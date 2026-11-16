@@ -64,3 +64,22 @@
 @utility animate-marquee {
   animation: marquee 180s linear infinite;
 }
+
+/* Smooth native <details> accordion animation (Modern Web Guidance) */
+@media (prefers-reduced-motion: no-preference) {
+  details {
+    interpolate-size: allow-keywords;
+  }
+
+  details::details-content {
+    block-size: 0;
+    overflow-y: clip;
+    transition:
+      block-size 0.3s ease,
+      content-visibility 0.3s ease allow-discrete;
+  }
+
+  details[open]::details-content {
+    block-size: auto;
+  }
+}

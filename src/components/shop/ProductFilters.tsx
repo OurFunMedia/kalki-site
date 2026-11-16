@@ -92,7 +92,7 @@ export default function ProductFilters({
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           onKeyDown={handleKeyDown}
-          className="w-full md:w-64 pl-4 pr-10 py-2.5 border border-stone-300 rounded-full bg-white text-sm focus:outline-none focus:border-[#4A3B32] focus:ring-1 focus:ring-[#4A3B32] transition-shadow shadow-sm"
+          className="w-full md:w-64 pl-4 pr-10 py-2.5 border border-stone-300 rounded-full bg-white text-sm focus-visible:outline-2 focus-visible:outline-primary focus:border-[#4A3B32] transition-shadow shadow-sm"
         />
         <button 
           onClick={() => performSearch(search)}

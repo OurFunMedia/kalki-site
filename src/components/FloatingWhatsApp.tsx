@@ -61,7 +61,7 @@ export default function FloatingWhatsApp() {
                                 rows={4}
                                 placeholder="輸入訊息…"
                                 aria-label="WhatsApp 訊息內容"
-                                className="w-full text-sm text-charcoal placeholder:text-stone-400 focus:outline-none resize-none bg-transparent"
+                                className="w-full text-sm text-charcoal placeholder:text-stone-400 rounded-sm focus-visible:outline-2 focus-visible:outline-primary resize-none bg-transparent"
                             />
                         </div>
                         <button

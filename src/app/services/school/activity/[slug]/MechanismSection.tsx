@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { allSchoolActivities } from "../../activities";
@@ -15,20 +15,25 @@ const MECHANISMS = [
 
 export default function MechanismSection({ currentSlug }: { currentSlug: string }) {
     const [activeTag, setActiveTag] = useState<string | null>(null);
+    const dialogRef = useRef<HTMLDialogElement>(null);
 
-    // 彈出視窗開啟時：鎖定背景捲動 + ESC 關閉
+    // 同步原生 <dialog> Top Layer 狀態與背景捲動鎖定
     useEffect(() => {
-        if (!activeTag) return;
-        const onKey = (e: KeyboardEvent) => {
-            if (e.key === "Escape") setActiveTag(null);
-        };
-        window.addEventListener("keydown", onKey);
-        const prevOverflow = document.body.style.overflow;
-        document.body.style.overflow = "hidden";
-        return () => {
-            window.removeEventListener("keydown", onKey);
-            document.body.style.overflow = prevOverflow;
-        };
+        const dialog = dialogRef.current;
+        if (!dialog) return;
+
+        if (activeTag) {
+            if (!dialog.open) {
+                dialog.showModal();
+            }
+            const prevOverflow = document.body.style.overflow;
+            document.body.style.overflow = "hidden";
+            return () => {
+                document.body.style.overflow = prevOverflow;
+            };
+        } else if (dialog.open) {
+            dialog.close();
+        }
     }, [activeTag]);
 
     const related = activeTag
@@ -53,7 +58,7 @@ export default function MechanismSection({ currentSlug }: { currentSlug: string 
                         onClick={() => setActiveTag(m.tag)}
                         aria-haspopup="dialog"
                         aria-label={`查看與「${m.tag}」相關的活動`}
-                        className="group focus:outline-none cursor-pointer"
+                        className="group rounded-full focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-4 cursor-pointer"
                     >
                         <Image
                             src={m.image}
@@ -72,27 +77,24 @@ export default function MechanismSection({ currentSlug }: { currentSlug: string 
                 歡迎透過以下途徑與我們聯絡，我們會因應貴校校情，提供合適的活動建議及報價。
             </p>
 
-            {activeTag && (
-                <div
-                    className="fixed inset-0 z-[100] flex items-center justify-center p-4"
-                    role="dialog"
-                    aria-modal="true"
-                    aria-label={`「${activeTag}」相關活動`}
-                >
-                    {/* 背景遮罩，點擊關閉 */}
-                    <button
-                        type="button"
-                        aria-label="關閉彈出視窗"
-                        onClick={() => setActiveTag(null)}
-                        className="absolute inset-0 w-full h-full bg-black/50 cursor-default"
-                    />
-
+            <dialog
+                ref={dialogRef}
+                onClose={() => setActiveTag(null)}
+                onClick={(e) => {
+                    if (e.target === e.currentTarget) {
+                        e.currentTarget.close();
+                    }
+                }}
+                aria-label={activeTag ? `「${activeTag}」相關活動` : undefined}
+                className="fixed inset-0 m-0 h-full w-full max-h-none max-w-none bg-transparent p-4 backdrop:bg-black/50 open:flex items-center justify-center"
+            >
+                {active && (
                     <div className="relative bg-white rounded-3xl shadow-2xl w-full max-w-3xl max-h-[85vh] overflow-y-auto p-6 md:p-8 text-left">
                         <button
                             type="button"
-                            onClick={() => setActiveTag(null)}
+                            onClick={() => dialogRef.current?.close()}
                             aria-label="關閉"
-                            className="absolute top-4 right-4 w-9 h-9 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-500 flex items-center justify-center transition-colors cursor-pointer"
+                            className="absolute top-4 right-4 w-9 h-9 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-500 flex items-center justify-center transition-colors focus-visible:outline-2 focus-visible:outline-primary cursor-pointer"
                         >
                             <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5} aria-hidden="true">
                                 <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
@@ -101,13 +103,13 @@ export default function MechanismSection({ currentSlug }: { currentSlug: string 
 
                         <div className="flex flex-col items-center text-center">
                             <Image
-                                src={active!.image}
-                                alt={activeTag}
+                                src={active.image}
+                                alt={active.tag}
                                 width={180}
                                 height={180}
                                 className="h-24 w-24 object-contain rounded-full"
                             />
-                            <h3 className="text-xl md:text-2xl font-serif text-charcoal mt-3">{activeTag} 相關活動</h3>
+                            <h3 className="text-xl md:text-2xl font-serif text-charcoal mt-3">{active.tag} 相關活動</h3>
                             <p className="text-stone-500 text-sm mt-1">共 {related.length} 項活動，點擊查看詳細介紹</p>
                         </div>
 
@@ -116,7 +118,7 @@ export default function MechanismSection({ currentSlug }: { currentSlug: string 
                                 <Link
                                     key={a.slug}
                                     href={`/services/school/activity/${a.slug}`}
-                                    onClick={() => setActiveTag(null)}
+                                    onClick={() => dialogRef.current?.close()}
                                     className="group flex gap-4 rounded-2xl border border-stone-100 bg-white p-3 hover:shadow-md transition-all"
                                 >
                                     <div className="relative w-20 h-20 flex-shrink-0 rounded-xl overflow-hidden bg-stone-100">
@@ -141,8 +143,9 @@ export default function MechanismSection({ currentSlug }: { currentSlug: string 
                             ))}
                         </div>
                     </div>
-                </div>
-            )}
+                )}
+            </dialog>
         </div>
     );
 }
+

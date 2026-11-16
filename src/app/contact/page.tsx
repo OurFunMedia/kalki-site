@@ -31,15 +31,15 @@ export default function ContactPage() {
                         <form className="space-y-6">
                             <div>
                                 <label htmlFor="name" className="block text-sm font-medium text-stone-500 mb-1">姓名 Name</label>
-                                <input type="text" id="name" className="w-full px-4 py-2 bg-stone-50 border border-stone-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20" />
+                                <input type="text" id="name" className="w-full px-4 py-2 bg-stone-50 border border-stone-200 rounded-lg focus-visible:outline-2 focus-visible:outline-primary" />
                             </div>
                             <div>
                                 <label htmlFor="email" className="block text-sm font-medium text-stone-500 mb-1">Email</label>
-                                <input type="email" id="email" className="w-full px-4 py-2 bg-stone-50 border border-stone-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20" />
+                                <input type="email" id="email" className="w-full px-4 py-2 bg-stone-50 border border-stone-200 rounded-lg focus-visible:outline-2 focus-visible:outline-primary" />
                             </div>
                             <div>
                                 <label htmlFor="message" className="block text-sm font-medium text-stone-500 mb-1">訊息 Message</label>
-                                <textarea id="message" rows={4} className="w-full px-4 py-2 bg-stone-50 border border-stone-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20"></textarea>
+                                <textarea id="message" rows={4} className="w-full px-4 py-2 bg-stone-50 border border-stone-200 rounded-lg focus-visible:outline-2 focus-visible:outline-primary"></textarea>
                             </div>
                             <button type="button" className="w-full py-3 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors font-medium tracking-wide">
                                 發送訊息 Send Message

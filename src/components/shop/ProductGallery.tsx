@@ -228,7 +228,7 @@ export default function ProductGallery({
       <button
         key={index}
         onClick={() => goTo(index)}
-        className={`relative flex-shrink-0 w-16 h-16 md:w-20 md:h-20 border-2 overflow-hidden transition-all duration-200 focus:outline-none ${
+        className={`relative flex-shrink-0 w-16 h-16 md:w-20 md:h-20 border-2 overflow-hidden transition-all duration-200 focus-visible:outline-2 focus-visible:outline-primary ${
           isActive
             ? 'border-primary opacity-100 shadow-sm'
             : 'border-transparent opacity-60 hover:opacity-90 hover:border-secondary/40'
@@ -279,14 +279,14 @@ export default function ProductGallery({
           <>
             <button
               onClick={goPrev}
-              className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center bg-white/80 hover:bg-white text-charcoal/70 hover:text-charcoal rounded-full shadow-md opacity-0 group-hover:opacity-100 transition-all duration-200 focus:opacity-100 focus:outline-none focus:ring-2 focus:ring-primary"
+              className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center bg-white/80 hover:bg-white text-charcoal/70 hover:text-charcoal rounded-full shadow-md opacity-0 group-hover:opacity-100 transition-all duration-200 focus:opacity-100 focus-visible:outline-2 focus-visible:outline-primary"
               aria-label="上一張"
             >
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
             </button>
             <button
               onClick={goNext}
-              className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center bg-white/80 hover:bg-white text-charcoal/70 hover:text-charcoal rounded-full shadow-md opacity-0 group-hover:opacity-100 transition-all duration-200 focus:opacity-100 focus:outline-none focus:ring-2 focus:ring-primary"
+              className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center bg-white/80 hover:bg-white text-charcoal/70 hover:text-charcoal rounded-full shadow-md opacity-0 group-hover:opacity-100 transition-all duration-200 focus:opacity-100 focus-visible:outline-2 focus-visible:outline-primary"
               aria-label="下一張"
             >
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6"/></svg>

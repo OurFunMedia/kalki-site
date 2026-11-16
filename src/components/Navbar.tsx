@@ -86,8 +86,9 @@ export default function Navbar({ transparent = false }: { transparent?: boolean 
                 {/* Mobile Menu Button */}
                 <button
                     onClick={toggleMenu}
-                    className="md:hidden z-50 p-2 focus:outline-none"
+                    className="md:hidden z-50 p-2 rounded-sm focus-visible:outline-2 focus-visible:outline-primary"
                     aria-label="Toggle menu"
+                    aria-expanded={isMenuOpen}
                 >
                     <div className={`w-6 h-0.5 mb-1.5 transition-all duration-300 ${isMenuOpen ? 'rotate-45 translate-y-2 bg-charcoal' : (showTransparent ? 'bg-white' : 'bg-charcoal')}`}></div>
                     <div className={`w-6 h-0.5 mb-1.5 transition-all duration-300 ${isMenuOpen ? 'opacity-0' : (showTransparent ? 'bg-white' : 'bg-charcoal')}`}></div>
