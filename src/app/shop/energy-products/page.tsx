@@ -123,7 +123,7 @@ export default async function EnergyProductsPage({
                     </div>
                 )}
             </div>
-            <Footer />
+            <div className="-mx-6 md:-mx-12"><Footer /></div>
         </div>
     )
 }

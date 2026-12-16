@@ -140,7 +140,7 @@ export default async function ShopPage() {
                     </div>
                 </div>
             </div>
-            <Footer />
+            <div className="-mx-6 md:-mx-12"><Footer /></div>
         </div>
     )
 }

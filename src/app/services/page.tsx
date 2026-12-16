@@ -102,7 +102,7 @@ export default async function NgoPage() {
             </div>
             
             <NgoCarousel />
-            <Footer />
+            <div className="-mx-6 md:-mx-12"><Footer /></div>
         </div>
     )
 }
