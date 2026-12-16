@@ -187,7 +187,7 @@ const guideBody = `
       <tr><td>商品詳情頁</td><td><code>/shop/product/&lt;商品網址&gt;</code></td><td><strong>Products</strong></td><td><code>outstatic/content/products/</code></td></tr>
     </table>
 
-    <div class="box warn"><strong>請勿修改其他集合：</strong>後台左側還會看到 Events、NGO Projects、Shop Banners、Notices、Instructors 等集合，這些不屬於自行更新範疇（部分修改後不會在網站顯示，或會影響其他頁面）。如需更改這些內容，請聯絡開發人員代為處理。</div>
+    <div class="box warn"><strong>請勿修改其他集合：</strong>後台左側還會看到 Events、NGO Projects、Shop Banners、Notices 等集合，這些不屬於自行更新範疇（部分修改後不會在網站顯示，或會影響其他頁面）。如需更改這些內容，請聯絡開發人員代為處理。</div>
 
     <h3>1.3 更新內容的流程</h3>
     <ol>
