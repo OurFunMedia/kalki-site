@@ -1,6 +1,6 @@
 {
-  "commit": "08fc15223c8777241aadaeace8aff2f4a4c634dd",
-  "generated": "2026-12-16T10:49:53.011Z",
+  "commit": "103572a3368927775b3cffaed9639618aa733561",
+  "generated": "2026-12-16T10:57:39.117Z",
   "metadata": [
     {
       "__outstatic": {
@@ -264,24 +264,6 @@
     },
     {
       "__outstatic": {
-        "commit": "64cc9ea2587aca291e641bf158ae028b9c4d9956",
-        "hash": "2583512233",
-        "path": "outstatic/content/classes/ce-shi-shi-fan-2.mdx"
-      },
-      "author": {
-        "name": "Toby Yip",
-        "picture": "https://avatars.githubusercontent.com/u/63656845?v=4"
-      },
-      "collection": "classes",
-      "description": "Test 2 @20260120_1730",
-      "intensity": "★★★★★",
-      "publishedAt": "2026-01-20T10:19:44.687Z",
-      "slug": "ce-shi-shi-fan-2",
-      "status": "draft",
-      "title": "測試示範2"
-    },
-    {
-      "__outstatic": {
         "commit": "74c5e796df2060425823d25c2af688cca2f1a801",
         "hash": "2964520952",
         "path": "outstatic/content/classes/ce-shi-shi-fan.mdx"
@@ -395,6 +377,26 @@
       "slug": "vinyasa-yoga",
       "status": "published",
       "title": "Vinyasa Yoga "
+    },
+    {
+      "__outstatic": {
+        "commit": "103572a3368927775b3cffaed9639618aa733561",
+        "hash": "2156103890",
+        "path": "outstatic/content/classes/ce-shi-shi-fan-2.mdx"
+      },
+      "author": {
+        "name": "Bella ",
+        "picture": "https://avatars.githubusercontent.com/u/289161950?v=4"
+      },
+      "collection": "classes",
+      "coverImage": "",
+      "description": "Test 2 @20260120_1730",
+      "instructor": "Kay Ku ",
+      "intensity": "★★",
+      "publishedAt": "2026-01-20T10:19:44.687Z",
+      "slug": "ce-shi-shi-fan-2",
+      "status": "draft",
+      "title": "Vinyasa Yoga 流瑜伽 "
     }
   ]
 }
