@@ -1,6 +1,6 @@
 {
-  "commit": "afaae49db90968061907fb51a75ba18df703f27c",
-  "generated": "2026-12-16T10:49:13.305Z",
+  "commit": "e6deeec037f2f83616e9d36d5eb8925f8305b9e2",
+  "generated": "2026-12-16T10:49:33.879Z",
   "media": [
     {
       "__outstatic": {
@@ -121,6 +121,17 @@
       "alt": "",
       "filename": "pachamama-IwNT.jpg",
       "publishedAt": "2026-08-31T07:20:12.367Z",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "e6deeec037f2f83616e9d36d5eb8925f8305b9e2",
+        "hash": "1320548438",
+        "path": "public/images/products/say03934-2-U2Nj.jpg"
+      },
+      "alt": "",
+      "filename": "say03934-2-U2Nj.jpg",
+      "publishedAt": "2026-12-16T10:49:33.879Z",
       "type": "image"
     }
   ]
