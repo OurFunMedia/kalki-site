@@ -1,6 +1,6 @@
 {
-  "commit": "46203ee4e7bb72a1b98e72e75342d0901d668649",
-  "generated": "2026-12-16T13:22:05.246Z",
+  "commit": "cee1f7322cc203a1e963f6fd2e0d2d8d30557cbf",
+  "generated": "2026-12-16T13:22:12.580Z",
   "metadata": [
     {
       "__outstatic": {
@@ -401,8 +401,8 @@
     },
     {
       "__outstatic": {
-        "commit": "46203ee4e7bb72a1b98e72e75342d0901d668649",
-        "hash": "1903680913",
+        "commit": "cee1f7322cc203a1e963f6fd2e0d2d8d30557cbf",
+        "hash": "2279032545",
         "path": "outstatic/content/workshops/demo-gong-zuo-fang.mdx"
       },
       "author": {
@@ -415,7 +415,7 @@
       "price": "0",
       "publishedAt": "2026-12-16T14:07:46.528Z",
       "slug": "demo-gong-zuo-fang",
-      "status": "draft",
+      "status": "published",
       "title": "Demo 工作坊"
     }
   ]
