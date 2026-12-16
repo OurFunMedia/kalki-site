@@ -8,6 +8,10 @@
             "fieldType": "String",
             "required": true
         },
+        "instructor": {
+            "title": "Instructor （導師）",
+            "fieldType": "String"
+        },
         "description": {
             "title": "Description",
             "fieldType": "Text",

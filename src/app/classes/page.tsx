@@ -10,13 +10,14 @@ type Class = {
     intensity: string
     description: string
     coverImage?: string
+    instructor?: string
 }
 
 async function getClasses() {
     const db = await load()
     const classes = await db
         .find({ collection: 'classes', status: 'published' })
-        .project(['title', 'description', 'intensity', 'duration', 'coverImage', 'slug'])
+        .project(['title', 'instructor', 'description', 'intensity', 'duration', 'coverImage', 'slug'])
         .sort({ publishedAt: -1 })
         .toArray()
     return classes
@@ -60,7 +61,7 @@ export default async function ClassesPage() {
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                     {classes.length === 0 && <p className="text-center w-full col-span-3 text-stone-500">暫無課程資料</p>}
                     {classes.map((cls) => (
-                        <div key={cls.slug} className="group bg-white p-6 rounded-2xl shadow-sm hover:shadow-lg transition-all border border-stone-100 duration-500">
+                        <div key={cls.slug} className="group bg-white p-6 rounded-2xl shadow-sm hover:shadow-lg transition-all border border-stone-100 duration-500 flex flex-col">
                             <div className="h-56 bg-stone-200 rounded-xl mb-6 overflow-hidden relative">
                                 {cls.coverImage ? (
                                     <img src={cls.coverImage} alt={cls.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
@@ -74,10 +75,21 @@ export default async function ClassesPage() {
                                 <h3 className="text-2xl font-serif text-charcoal group-hover:text-primary transition-colors">{cls.title}</h3>
                                 <span className="text-xs font-bold text-stone-400 border border-stone-200 px-2 py-1 rounded-full">{cls.duration}</span>
                             </div>
+                            {cls.instructor && (
+                                <p className="text-sm text-stone-500 mb-1">導師：{cls.instructor}</p>
+                            )}
                             <p className="text-sm text-stone-500 mb-4">強度: {cls.intensity}</p>
-                            <p className="text-stone-600 leading-relaxed text-sm">
+                            <p className="text-stone-600 leading-relaxed text-sm mb-6">
                                 {cls.description}
                             </p>
+                            <a
+                                href={`https://wa.me/85268091683?text=${encodeURIComponent(`本人想預約 ${cls.title.trim()} 課堂`)}`}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="mt-auto block px-6 py-3 bg-primary text-white text-sm font-bold tracking-widest hover:bg-opacity-90 transition-all rounded text-center"
+                            >
+                                Book Now 立即報名
+                            </a>
                         </div>
                     ))}
                 </div>

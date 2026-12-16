@@ -259,6 +259,7 @@ OST_TOKEN_SECRET=任意32字元以上亂碼字串</code></pre>
       <li><span class="stepnum">3</span>填寫欄位（必填欄位見 4.4 說明）：
         <ul>
           <li><strong>Title</strong>：課程名稱，例如「Hatha Flow」。</li>
+          <li><strong>Instructor（導師，選填）</strong>：導師名稱，顯示在課程名稱下方；未填寫則不顯示。</li>
           <li><strong>Description</strong>：課程簡介文字。</li>
           <li><strong>Duration</strong>：課程長度，例如「60 min」。</li>
           <li><strong>Intensity</strong>：強度，例如「★★☆☆☆」。</li>
@@ -292,12 +293,14 @@ OST_TOKEN_SECRET=任意32字元以上亂碼字串</code></pre>
     <table class="field-table">
       <tr><th>欄位</th><th>顯示位置</th><th>必填</th><th>範例</th></tr>
       <tr><td>Title</td><td>卡片標題</td><td><span class="req">必填</span></td><td>Hatha Flow</td></tr>
+      <tr><td>Instructor（導師）</td><td>課程名稱下方「導師：名字」（未填寫則不顯示）</td><td>選填</td><td>Sarah Chen</td></tr>
       <tr><td>Description</td><td>卡片內文</td><td><span class="req">必填</span></td><td>透過溫和的流動與呼吸練習…</td></tr>
       <tr><td>Duration</td><td>卡片右上角標籤</td><td>選填</td><td>60 min</td></tr>
       <tr><td>Intensity</td><td>卡片「強度:」一行</td><td>選填</td><td>★★☆☆☆</td></tr>
       <tr><td>正文編輯器</td><td>（課程頁未顯示；位於 Title 下方，沒有標籤，詳細說明請寫在 Description）</td><td>選填</td><td>內部紀錄／擴充</td></tr>
       <tr><td>Cover Image</td><td>卡片上方封面圖（未上傳時顯示佔位圖）</td><td>選填</td><td>課程代表圖</td></tr>
     </table>
+    <div class="box tip"><strong>小提醒：</strong>每張課程卡底部會自動顯示「Book Now 立即報名」WhatsApp 按鈕，點擊後會開啟 WhatsApp 並預填「本人想預約（課程名稱）課堂」，無需另外設定。</div>
   </div>
 
   <div class="section">
