@@ -41,8 +41,8 @@ export default function Navbar({ transparent = false }: { transparent?: boolean 
 
     const navLinks = [
         { href: '/services', label: '外展/到校' },
-        { href: '/workshops', label: '課堂/工作坊' },
-        { href: '/classes', label: '培訓/課程' },
+        { href: '/workshops', label: '培訓及工作坊' },
+        { href: '/classes', label: '課堂' },
         { href: '/shop', label: '商店' },
         { href: '/ourteam', label: '導師' },
         { href: '/about', label: '關於我們' },
