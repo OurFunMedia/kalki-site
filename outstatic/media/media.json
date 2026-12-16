@@ -1,6 +1,6 @@
 {
-  "commit": "",
-  "generated": "Mon, 31 Aug 2026 07:20:12 GMT",
+  "commit": "5f9274cee82c4b3687617c81da6b36455320a81e",
+  "generated": "2026-12-16T09:09:58.960Z",
   "media": [
     {
       "__outstatic": {
@@ -110,6 +110,17 @@
       "alt": "",
       "filename": "pachamama-IwNT.jpg",
       "publishedAt": "2026-08-31T07:20:12.367Z",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "5f9274cee82c4b3687617c81da6b36455320a81e",
+        "hash": "164358376",
+        "path": "public/images/products/vinyasa_yoga-g5ND.jpg"
+      },
+      "alt": "",
+      "filename": "vinyasa_yoga-g5ND.jpg",
+      "publishedAt": "2026-12-16T09:09:58.960Z",
       "type": "image"
     }
   ]
