@@ -1,6 +1,6 @@
 {
-  "commit": "3e9f4071aaa76c62050582acd15fd34d6cf64fff",
-  "generated": "2026-12-16T07:48:00.830Z",
+  "commit": "82d9ef9c310715bee4f3c148d0088aae39a0893a",
+  "generated": "2026-12-16T07:50:26.293Z",
   "metadata": [
     {
       "__outstatic": {
@@ -395,8 +395,8 @@
     },
     {
       "__outstatic": {
-        "commit": "3e9f4071aaa76c62050582acd15fd34d6cf64fff",
-        "hash": "3237592717",
+        "commit": "82d9ef9c310715bee4f3c148d0088aae39a0893a",
+        "hash": "1170106435",
         "path": "outstatic/content/classes/vinyasa-yoga.mdx"
       },
       "author": {
