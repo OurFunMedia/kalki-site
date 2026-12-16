@@ -20,6 +20,12 @@
         "intensity": {
             "title": "Intensity",
             "fieldType": "String"
+        },
+        "coverImage": {
+            "required": false,
+            "fieldType": "Image",
+            "dataType": "image",
+            "title": "Cover Image"
         }
     }
 }

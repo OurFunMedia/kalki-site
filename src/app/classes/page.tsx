@@ -9,13 +9,14 @@ type Class = {
     duration: string
     intensity: string
     description: string
+    coverImage?: string
 }
 
 async function getClasses() {
     const db = await load()
     const classes = await db
         .find({ collection: 'classes', status: 'published' })
-        .project(['title', 'description', 'intensity', 'duration', 'slug'])
+        .project(['title', 'description', 'intensity', 'duration', 'coverImage', 'slug'])
         .sort({ publishedAt: -1 })
         .toArray()
     return classes
@@ -61,9 +62,13 @@ export default async function ClassesPage() {
                     {classes.map((cls) => (
                         <div key={cls.slug} className="group bg-white p-6 rounded-2xl shadow-sm hover:shadow-lg transition-all border border-stone-100 duration-500">
                             <div className="h-56 bg-stone-200 rounded-xl mb-6 overflow-hidden relative">
-                                <div className="absolute inset-0 bg-stone-100 flex items-center justify-center text-stone-300">
-                                    Image
-                                </div>
+                                {cls.coverImage ? (
+                                    <img src={cls.coverImage} alt={cls.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                                ) : (
+                                    <div className="absolute inset-0 bg-stone-100 flex items-center justify-center text-stone-300">
+                                        Image
+                                    </div>
+                                )}
                             </div>
                             <div className="flex justify-between items-baseline mb-2">
                                 <h3 className="text-2xl font-serif text-charcoal group-hover:text-primary transition-colors">{cls.title}</h3>

@@ -262,8 +262,8 @@ OST_TOKEN_SECRET=任意32字元以上亂碼字串</code></pre>
           <li><strong>Description</strong>：課程簡介文字。</li>
           <li><strong>Duration</strong>：課程長度，例如「60 min」。</li>
           <li><strong>Intensity</strong>：強度，例如「★★☆☆☆」。</li>
-          <li><strong>Content（選填）</strong>：更詳細的課程說明（下方編輯器）。</li>
-          <li><strong>Cover Image（選填）</strong>：課程代表圖。</li>
+          <li><strong>正文編輯器（選填）</strong>：Title 下方沒有標籤的大編輯區。目前課程頁不會顯示正文，詳細課程說明請寫在 Description；正文僅作內部紀錄／日後擴充。</li>
+          <li><strong>Cover Image（選填）</strong>：在欄位區（與 Duration、Intensity 同一區）上傳課程代表圖，會顯示在課程卡片上方；未上傳時顯示佔位圖。</li>
         </ul>
       </li>
       <li><span class="stepnum">4</span>點擊 <strong>Publish</strong>（發布）按鈕。</li>
@@ -295,8 +295,8 @@ OST_TOKEN_SECRET=任意32字元以上亂碼字串</code></pre>
       <tr><td>Description</td><td>卡片內文</td><td><span class="req">必填</span></td><td>透過溫和的流動與呼吸練習…</td></tr>
       <tr><td>Duration</td><td>卡片右上角標籤</td><td>選填</td><td>60 min</td></tr>
       <tr><td>Intensity</td><td>卡片「強度:」一行</td><td>選填</td><td>★★☆☆☆</td></tr>
-      <tr><td>Content</td><td>（目前頁面未顯示，僅留作擴充）</td><td>選填</td><td>長篇課程說明</td></tr>
-      <tr><td>Cover Image</td><td>（目前頁面顯示佔位圖）</td><td>選填</td><td>課程代表圖</td></tr>
+      <tr><td>正文編輯器</td><td>（課程頁未顯示；位於 Title 下方，沒有標籤，詳細說明請寫在 Description）</td><td>選填</td><td>內部紀錄／擴充</td></tr>
+      <tr><td>Cover Image</td><td>卡片上方封面圖（未上傳時顯示佔位圖）</td><td>選填</td><td>課程代表圖</td></tr>
     </table>
   </div>
 
@@ -450,7 +450,7 @@ OST_TOKEN_SECRET=任意32字元以上亂碼字串</code></pre>
     <h3>7.4 上傳圖片</h3>
     <ul>
       <li>在編輯畫面的 <strong>Cover Image</strong> 欄位可上傳圖片，Outstatic 會將圖片存入 <code>public/images/</code>。</li>
-      <li>目前課程卡片顯示的仍是佔位圖（Image 區塊），若需讓封面圖顯示於網站，需要開發人員調整頁面程式碼。</li>
+      <li>課程的封面圖會顯示在課程卡片上方；未上傳封面圖的課程會顯示佔位圖（Image 區塊）。</li>
       <li>商品的封面圖與額外圖片會直接顯示於列表頁與詳情頁輪播，無需額外調整程式碼。</li>
     </ul>
   </div>
