@@ -1,6 +1,6 @@
 {
-  "commit": "91a1e2d622f117292cf58228e678d1d71f0b1d6f",
-  "generated": "2026-12-16T09:10:13.877Z",
+  "commit": "0c5860fefba871716f54e6bcd1f9d1a994158cd9",
+  "generated": "2026-12-16T09:38:40.452Z",
   "metadata": [
     {
       "__outstatic": {
@@ -19,24 +19,6 @@
       "slug": "ngo-seniors",
       "status": "published",
       "title": "NGO及樂齡"
-    },
-    {
-      "__outstatic": {
-        "commit": "13d6d200416fbabf112841e5ad9123a3d54f5d6d",
-        "hash": "3487878423",
-        "path": "outstatic/content/instructors/sarah-chen.md"
-      },
-      "author": {
-        "name": "Toby Yip",
-        "picture": "https://avatars.githubusercontent.com/u/63656845?v=4"
-      },
-      "collection": "instructors",
-      "coverImage": "/images/instructor-sarah.jpg",
-      "publishedAt": "2024-01-14T00:00:00.000Z",
-      "slug": "sarah-chen",
-      "specialties": "Hatha / Yin / Mindfulness",
-      "status": "published",
-      "title": "Bella Wong"
     },
     {
       "__outstatic": {
