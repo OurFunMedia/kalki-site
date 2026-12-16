@@ -12,6 +12,10 @@
             "title": "Instructor （導師）",
             "fieldType": "String"
         },
+        "time": {
+            "title": "Time （時間）",
+            "fieldType": "String"
+        },
         "description": {
             "title": "Description",
             "fieldType": "Text",

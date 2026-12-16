@@ -235,8 +235,9 @@ const guideBody = `
       <li><span class="stepnum">3</span>填寫欄位（必填欄位見 4.4 說明）：
         <ul>
           <li><strong>Title</strong>：課程名稱，例如「Hatha Flow」。</li>
+          <li><strong>Time（時間，選填）</strong>：上課時間，例如「逢星期六 10:00–11:00」，顯示在導師一行上方；未填寫則不顯示。</li>
           <li><strong>Instructor（導師，選填）</strong>：導師名稱，顯示在課程名稱下方；未填寫則不顯示。</li>
-          <li><strong>Description</strong>：課程簡介文字。</li>
+          <li><strong>Description</strong>：課程簡介文字。分段方法：段與段之間空一行，網站會按相同方式分段顯示。</li>
           <li><strong>Duration</strong>：課程長度，例如「60 min」。</li>
           <li><strong>Intensity</strong>：強度，例如「★★☆☆☆」。</li>
           <li><strong>正文編輯器（選填）</strong>：Title 下方沒有標籤的大編輯區。目前課程頁不會顯示正文，詳細課程說明請寫在 Description；正文僅作內部紀錄／日後擴充。</li>
@@ -269,7 +270,8 @@ const guideBody = `
     <table class="field-table">
       <tr><th>欄位</th><th>顯示位置</th><th>必填</th><th>範例</th></tr>
       <tr><td>Title</td><td>卡片標題</td><td><span class="req">必填</span></td><td>Hatha Flow</td></tr>
-      <tr><td>Instructor（導師）</td><td>課程名稱下方「導師：名字」（未填寫則不顯示）</td><td>選填</td><td>Sarah Chen</td></tr>
+      <tr><td>Time（時間）</td><td>導師一行上方「時間：…」（未填寫則不顯示）</td><td>選填</td><td>逢星期六 10:00–11:00</td></tr>
+      <tr><td>Instructor（導師）</td><td>課程名稱下方「導師：名字」（未填寫則不顯示）</td><td>選填</td><td>Kathy</td></tr>
       <tr><td>Description</td><td>卡片內文</td><td><span class="req">必填</span></td><td>透過溫和的流動與呼吸練習…</td></tr>
       <tr><td>Duration</td><td>卡片右上角標籤</td><td>選填</td><td>60 min</td></tr>
       <tr><td>Intensity</td><td>卡片「強度:」一行</td><td>選填</td><td>★★☆☆☆</td></tr>

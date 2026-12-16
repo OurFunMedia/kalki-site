@@ -11,13 +11,14 @@ type Class = {
     description: string
     coverImage?: string
     instructor?: string
+    time?: string
 }
 
 async function getClasses() {
     const db = await load()
     const classes = await db
         .find({ collection: 'classes', status: 'published' })
-        .project(['title', 'instructor', 'description', 'intensity', 'duration', 'coverImage', 'slug'])
+        .project(['title', 'instructor', 'time', 'description', 'intensity', 'duration', 'coverImage', 'slug'])
         .sort({ publishedAt: -1 })
         .toArray()
     return classes
@@ -75,11 +76,14 @@ export default async function ClassesPage() {
                                 <h3 className="text-2xl font-serif text-charcoal group-hover:text-primary transition-colors">{cls.title}</h3>
                                 <span className="text-xs font-bold text-stone-400 border border-stone-200 px-2 py-1 rounded-full">{cls.duration}</span>
                             </div>
+                            {cls.time && (
+                                <p className="text-sm text-stone-500 mb-1">時間：{cls.time}</p>
+                            )}
                             {cls.instructor && (
                                 <p className="text-sm text-stone-500 mb-1">導師：{cls.instructor}</p>
                             )}
                             <p className="text-sm text-stone-500 mb-4">強度: {cls.intensity}</p>
-                            <p className="text-stone-600 leading-relaxed text-sm mb-6">
+                            <p className="text-stone-600 leading-relaxed text-sm mb-6 whitespace-pre-line">
                                 {cls.description}
                             </p>
                             <a

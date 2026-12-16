@@ -51,7 +51,7 @@ export default async function WorkshopsPage() {
                                     <span className="flex items-center gap-1">📍 {workshop.location}</span>
                                     <span className="flex items-center gap-1">💲 {workshop.price}</span>
                                 </div>
-                                <p className="text-stone-600 leading-relaxed">{workshop.description}</p>
+                                <p className="text-stone-600 leading-relaxed whitespace-pre-line">{workshop.description}</p>
                             </div>
 
                             {workshop.registrationLink && (
