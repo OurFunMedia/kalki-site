@@ -31,7 +31,7 @@ export default async function WorkshopsPage() {
         <div className="min-h-screen pt-24 px-6 md:px-12 bg-cream text-charcoal">
             <Navbar />
             <div className="max-w-4xl mx-auto py-12">
-                <h1 className="text-4xl md:text-6xl font-serif mb-12 text-center text-primary">課堂與工作坊 <span className="block text-lg font-sans text-stone-400 mt-4 tracking-widest uppercase">Classes & Workshops</span></h1>
+                <h1 className="text-4xl md:text-6xl font-serif mb-12 text-center text-primary">培訓及工作坊 <span className="block text-lg font-sans text-stone-400 mt-4 tracking-widest uppercase">Training & Workshops</span></h1>
 
                 <div className="space-y-8">
                     {workshops.length === 0 && (

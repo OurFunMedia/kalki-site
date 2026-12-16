@@ -57,7 +57,7 @@ export default async function ClassesPage() {
             <Navbar />
 
             <div className="max-w-5xl mx-auto py-12">
-                <h1 className="text-4xl md:text-6xl font-serif mb-12 text-center text-primary">我們的課程 <span className="block text-lg font-sans text-stone-400 mt-4 tracking-widest uppercase">Classes</span></h1>
+                <h1 className="text-4xl md:text-6xl font-serif mb-12 text-center text-primary">我們的課堂 <span className="block text-lg font-sans text-stone-400 mt-4 tracking-widest uppercase">Classes</span></h1>
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                     {classes.length === 0 && <p className="text-center w-full col-span-3 text-stone-500">暫無課程資料</p>}

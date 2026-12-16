@@ -125,7 +125,7 @@ const guideBody = `
   <div class="cover">
     <div class="brand">KALKI WELLNESS</div>
     <h1>網站內容管理操作指南</h1>
-    <div class="sub">課程頁（Classes）・ 工作坊頁（Workshops）・ 商品頁（Products）</div>
+    <div class="sub">課堂頁（Classes）・ 培訓及工作坊頁（Workshops）・ 商品頁（Products）</div>
     <div class="sub" style="margin-top:-16px;">新增・修改・刪除・發布</div>
     <div class="meta">適用版本：Outstatic CMS 2.x ／ Next.js 16<br>最後更新：2026 年 12 月</div>
   </div>
@@ -136,7 +136,7 @@ const guideBody = `
       <li>認識您的網站後台</li>
       <li>登入前準備</li>
       <li>登入內容管理後台</li>
-      <li>課程頁（/classes）內容管理
+      <li>課堂頁（/classes）內容管理
         <ol class="l2">
           <li>新增一筆課程</li>
           <li>修改現有課程</li>
@@ -144,7 +144,7 @@ const guideBody = `
           <li>課程欄位說明</li>
         </ol>
       </li>
-      <li>工作坊頁（/workshops）內容管理
+      <li>培訓及工作坊頁（/workshops）內容管理
         <ol class="l2">
           <li>新增一筆工作坊</li>
           <li>修改現有工作坊</li>
@@ -181,8 +181,8 @@ const guideBody = `
     <h3>1.2 內容存放位置（與網站對應）</h3>
     <table>
       <tr><th>頁面</th><th>網址</th><th>後台集合（Collection）</th><th>檔案位置</th></tr>
-      <tr><td>課程頁</td><td><code>/classes</code></td><td><strong>Classes</strong></td><td><code>outstatic/content/classes/</code></td></tr>
-      <tr><td>工作坊頁</td><td><code>/workshops</code></td><td><strong>Workshops</strong></td><td><code>outstatic/content/workshops/</code></td></tr>
+      <tr><td>課堂頁</td><td><code>/classes</code></td><td><strong>Classes</strong></td><td><code>outstatic/content/classes/</code></td></tr>
+      <tr><td>培訓及工作坊頁</td><td><code>/workshops</code></td><td><strong>Workshops</strong></td><td><code>outstatic/content/workshops/</code></td></tr>
       <tr><td>商品列表頁</td><td><code>/shop/energy-products</code></td><td><strong>Products</strong></td><td><code>outstatic/content/products/</code></td></tr>
       <tr><td>商品詳情頁</td><td><code>/shop/product/&lt;商品網址&gt;</code></td><td><strong>Products</strong></td><td><code>outstatic/content/products/</code></td></tr>
     </table>
@@ -225,8 +225,8 @@ const guideBody = `
   </div>
 
   <div class="section">
-    <h2>4. 課程頁（/classes）內容管理</h2>
-    <p>課程頁展示所有已發布的課程卡片，每張卡片包含課程名稱、時長、強度與簡介。本節說明如何在後台管理課程。</p>
+    <h2>4. 課堂頁（/classes）內容管理</h2>
+    <p>課堂頁展示所有已發布的課程卡片，每張卡片包含課程名稱、時長、強度與簡介。本節說明如何在後台管理課程。</p>
 
     <h3>4.1 新增一筆課程</h3>
     <ol>
@@ -240,7 +240,7 @@ const guideBody = `
           <li><strong>Description</strong>：課程簡介文字。分段方法：段與段之間空一行，網站會按相同方式分段顯示。</li>
           <li><strong>Duration</strong>：課程長度，例如「60 min」。</li>
           <li><strong>Intensity</strong>：強度，例如「★★☆☆☆」。</li>
-          <li><strong>正文編輯器（選填）</strong>：Title 下方沒有標籤的大編輯區。目前課程頁不會顯示正文，詳細課程說明請寫在 Description；正文僅作內部紀錄／日後擴充。</li>
+          <li><strong>正文編輯器（選填）</strong>：Title 下方沒有標籤的大編輯區。目前課堂頁不會顯示正文，詳細課程說明請寫在 Description；正文僅作內部紀錄／日後擴充。</li>
           <li><strong>Cover Image（選填）</strong>：在欄位區（與 Duration、Intensity 同一區）上傳課程代表圖，會顯示在課程卡片上方；未上傳時顯示佔位圖。</li>
         </ul>
       </li>
@@ -275,15 +275,15 @@ const guideBody = `
       <tr><td>Description</td><td>卡片內文</td><td><span class="req">必填</span></td><td>透過溫和的流動與呼吸練習…</td></tr>
       <tr><td>Duration</td><td>卡片右上角標籤</td><td>選填</td><td>60 min</td></tr>
       <tr><td>Intensity</td><td>卡片「強度:」一行</td><td>選填</td><td>★★☆☆☆</td></tr>
-      <tr><td>正文編輯器</td><td>（課程頁未顯示；位於 Title 下方，沒有標籤，詳細說明請寫在 Description）</td><td>選填</td><td>內部紀錄／擴充</td></tr>
+      <tr><td>正文編輯器</td><td>（課堂頁未顯示；位於 Title 下方，沒有標籤，詳細說明請寫在 Description）</td><td>選填</td><td>內部紀錄／擴充</td></tr>
       <tr><td>Cover Image</td><td>卡片上方封面圖（未上傳時顯示佔位圖）</td><td>選填</td><td>課程代表圖</td></tr>
     </table>
     <div class="box tip"><strong>小提醒：</strong>每張課程卡底部會自動顯示「Book Now 立即報名」WhatsApp 按鈕，點擊後會開啟 WhatsApp 並預填「本人想預約（課程名稱）課堂」，無需另外設定。</div>
   </div>
 
   <div class="section">
-    <h2>5. 工作坊頁（/workshops）內容管理</h2>
-    <p>工作坊頁以列表形式展示每一場工作坊，包含日期時間、地點、價格、報名連結與簡介，並提供「立即報名」按鈕。本節說明如何管理工作坊內容。</p>
+    <h2>5. 培訓及工作坊頁（/workshops）內容管理</h2>
+    <p>培訓及工作坊頁以列表形式展示每一場工作坊，包含日期時間、地點、價格、報名連結與簡介，並提供「立即報名」按鈕。本節說明如何管理工作坊內容。</p>
 
     <h3>5.1 新增一筆工作坊</h3>
     <ol>
@@ -317,7 +317,7 @@ const guideBody = `
       <li><span class="stepnum">2</span>點擊想刪除的工作坊標題進入編輯畫面。</li>
       <li><span class="stepnum">3</span>點擊 <strong>Delete</strong>（刪除）按鈕並確認。</li>
     </ol>
-    <div class="box warn"><strong>注意：</strong>刪除工作坊後，若 Workshops 集合中沒有任何已發布的內容，工作坊頁會顯示「目前沒有即將舉辦的工作坊」的空狀態訊息，屬正常現象。</div>
+    <div class="box warn"><strong>注意：</strong>刪除工作坊後，若 Workshops 集合中沒有任何已發布的內容，培訓及工作坊頁會顯示「目前沒有即將舉辦的工作坊」的空狀態訊息，屬正常現象。</div>
 
     <h3>5.4 工作坊欄位說明</h3>
     <table class="field-table">
@@ -453,15 +453,15 @@ const guideBody = `
     <h2>8. 備用資料（Fallback）機制說明</h2>
     <p>為避免 CMS 尚未設定或沒有內容時網站一片空白，程式內建了備用資料機制。了解它可避免誤會。</p>
 
-    <h3>8.1 課程頁（Classes）</h3>
+    <h3>8.1 課堂頁（Classes）</h3>
     <ul>
       <li>當 <strong>Classes 集合中沒有任何已發布的內容</strong>時，頁面會顯示程式內建的 3 筆示範課程（Hatha Flow、Vinyasa、Yin Yoga）。</li>
       <li>只要您在後台發布 <strong>至少一筆</strong>課程，頁面就會改為顯示 CMS 中的真實內容（示範課程不再出現）。</li>
     </ul>
 
-    <h3>8.2 工作坊頁（Workshops）</h3>
+    <h3>8.2 培訓及工作坊頁（Workshops）</h3>
     <ul>
-      <li>工作坊頁<strong>沒有</strong>內建的備用資料。當 Workshops 集合中沒有任何已發布的內容時，頁面會顯示「目前沒有即將舉辦的工作坊」空狀態訊息。</li>
+      <li>培訓及工作坊頁<strong>沒有</strong>內建的備用資料。當 Workshops 集合中沒有任何已發布的內容時，頁面會顯示「目前沒有即將舉辦的工作坊」空狀態訊息。</li>
     </ul>
 
     <h3>8.3 商品頁（Products）</h3>
@@ -469,7 +469,7 @@ const guideBody = `
       <li>商品列表頁（<code>/shop/energy-products</code>）<strong>沒有</strong>內建的備用資料。當 Products 集合中沒有任何已發布的內容時，頁面會顯示「找不到相關商品」空狀態訊息，屬正常現象。</li>
       <li>商店主頁（<code>/shop</code>）的宣傳橫幅若無已發布的「商店橫幅（Shop Banners）」內容，會顯示程式內建的示範橫幅。</li>
     </ul>
-    <div class="box warn"><strong>重要：</strong>若在課程頁（Classes）看到示範課程（Hatha Flow、Vinyasa、Yin Yoga），表示該集合目前沒有已發布的真實內容 —— 請在後台發布一筆真實課程，示範項目即會消失。</div>
+    <div class="box warn"><strong>重要：</strong>若在課堂頁（Classes）看到示範課程（Hatha Flow、Vinyasa、Yin Yoga），表示該集合目前沒有已發布的真實內容 —— 請在後台發布一筆真實課程，示範項目即會消失。</div>
   </div>
 
   <div class="section">
@@ -478,7 +478,7 @@ const guideBody = `
     <p>請確認：① 內容狀態為「已發布（published）」；② 部署平台已成功完成建置（約需 1–3 分鐘）；③ 若部署失敗，GitHub 儲存庫或部署平台的記錄中會有錯誤訊息，可請開發人員查看。</p>
 
     <h3>Q2. 為什麼網站顯示的內容和我後台看到的不同？</h3>
-    <p>最可能的原因：網站顯示的是「備用資料」（第 8 章）。當後台 Classes 集合沒有已發布內容時，網站會顯示內建的示範課程（Hatha Flow、Vinyasa、Yin Yoga）。請在後台發布一筆真實課程。工作坊頁與商品列表頁則無此機制，沒有已發布內容時會顯示空狀態訊息。</p>
+    <p>最可能的原因：網站顯示的是「備用資料」（第 8 章）。當後台 Classes 集合沒有已發布內容時，網站會顯示內建的示範課程（Hatha Flow、Vinyasa、Yin Yoga）。請在後台發布一筆真實課程。培訓及工作坊頁與商品列表頁則無此機制，沒有已發布內容時會顯示空狀態訊息。</p>
 
     <h3>Q3. 刪除了內容，可以復原嗎？</h3>
     <p>後台刪除會直接移除 GitHub 中的檔案，無法在後台復原。但由於內容都儲存在 GitHub，開發人員可以從提交歷史（git history）找回被刪除的檔案。</p>
