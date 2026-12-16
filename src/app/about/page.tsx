@@ -109,7 +109,7 @@ function SectionHeading({ title }: { title: string }) {
 
 export default function AboutPage() {
     return (
-        <div className="min-h-screen pt-28 pb-24 px-6 md:px-12 bg-cream text-charcoal">
+        <div className="min-h-screen pt-28 px-6 md:px-12 bg-cream text-charcoal">
             <Navbar />
             <div className="max-w-4xl mx-auto py-8">
                 {/* 頁面主標題 */}

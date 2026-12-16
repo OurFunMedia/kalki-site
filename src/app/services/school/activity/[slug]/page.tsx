@@ -38,7 +38,7 @@ export default async function SchoolActivityPage({ params }: PageProps) {
     if (!activity) notFound();
 
     return (
-        <div className="min-h-screen pt-36 pb-24 px-6 md:px-12 bg-cream text-charcoal">
+        <div className="min-h-screen pt-36 px-6 md:px-12 bg-cream text-charcoal">
             <Navbar />
             <div className="max-w-4xl mx-auto">
                 <Link
