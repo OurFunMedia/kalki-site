@@ -1,6 +1,6 @@
 {
-  "commit": "cee1f7322cc203a1e963f6fd2e0d2d8d30557cbf",
-  "generated": "2026-12-16T13:22:12.580Z",
+  "commit": "6f44474e3fa1d41f6687c2fbdfee20cc3d704779",
+  "generated": "2026-12-16T13:25:07.206Z",
   "metadata": [
     {
       "__outstatic": {
@@ -401,8 +401,8 @@
     },
     {
       "__outstatic": {
-        "commit": "cee1f7322cc203a1e963f6fd2e0d2d8d30557cbf",
-        "hash": "2279032545",
+        "commit": "6f44474e3fa1d41f6687c2fbdfee20cc3d704779",
+        "hash": "4257177039",
         "path": "outstatic/content/workshops/demo-gong-zuo-fang.mdx"
       },
       "author": {
@@ -410,9 +410,9 @@
         "picture": "https://avatars.githubusercontent.com/u/63656845?v=4"
       },
       "collection": "workshops",
-      "date": "2026－12－23",
+      "date": "2026－12－23 15:00-17:00",
       "location": "My Workshop",
-      "price": "0",
+      "price": "HK$ 0",
       "publishedAt": "2026-12-16T14:07:46.528Z",
       "slug": "demo-gong-zuo-fang",
       "status": "published",
