@@ -82,7 +82,7 @@ export default async function ClassesPage() {
                             {cls.instructor && (
                                 <p className="text-sm text-stone-500 mb-1">導師：{cls.instructor}</p>
                             )}
-                            <p className="text-sm text-stone-500 mb-4">強度: {cls.intensity}</p>
+                            <p className="text-sm text-stone-500 mb-4">強度：{cls.intensity}</p>
                             <p className="text-stone-600 leading-relaxed text-sm mb-6 whitespace-pre-line">
                                 {cls.description}
                             </p>
