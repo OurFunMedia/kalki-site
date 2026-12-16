@@ -17,7 +17,6 @@ type OutstaticProduct = {
     price: string
     memberPrice?: string
     origin?: string
-    purchaseLink?: string
     description?: string
     content?: string
     shortDescription?: string
@@ -47,8 +46,8 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     try {
         const db = await load()
         product = await db
-            .find({ collection: 'products', slug: resolvedParams.slug })
-            .project(['title', 'price', 'memberPrice', 'origin', 'purchaseLink', 'description', 'content', 'shortDescription', 'usage', 'ingredients', 'storage', 'slug', 'coverImage', 'category', 'images', 'videos', 'productCode'])
+            .find({ collection: 'products', slug: resolvedParams.slug, status: 'published' })
+            .project(['title', 'price', 'memberPrice', 'origin', 'description', 'content', 'shortDescription', 'usage', 'ingredients', 'storage', 'slug', 'coverImage', 'category', 'images', 'videos', 'productCode'])
             .first() as unknown as OutstaticProduct;
     } catch (error) {
         console.error('Error loading product details:', error);

@@ -127,14 +127,14 @@ const guideBody = `
     <h1>網站內容管理操作指南</h1>
     <div class="sub">課程頁（Classes）・ 工作坊頁（Workshops）・ 商品頁（Products）</div>
     <div class="sub" style="margin-top:-16px;">新增・修改・刪除・發布</div>
-    <div class="meta">適用版本：Outstatic CMS 2.x ／ Next.js 16<br>最後更新：2026 年 8 月</div>
+    <div class="meta">適用版本：Outstatic CMS 2.x ／ Next.js 16<br>最後更新：2026 年 12 月</div>
   </div>
 
   <div class="toc">
     <h2>目錄</h2>
     <ol>
       <li>認識您的網站後台</li>
-      <li>第一次使用：登入設定（GitHub OAuth）</li>
+      <li>登入前準備</li>
       <li>登入內容管理後台</li>
       <li>課程頁（/classes）內容管理
         <ol class="l2">
@@ -173,13 +173,10 @@ const guideBody = `
 
   <div class="section">
     <h2>1. 認識您的網站後台</h2>
-    <p>Kalki Wellness 網站使用 <strong>Outstatic CMS</strong>（內容管理系統）管理課程與工作坊。所有內容以 Markdown 檔案的形式存放在 GitHub 儲存庫中，後台提供一個圖形化介面讓您輕鬆新增、修改與刪除內容。</p>
+    <p>Kalki Wellness 網站使用 <strong>Outstatic CMS</strong>（內容管理系統）管理課程、工作坊與商品。本指南只涵蓋您可以自行更新的三個範疇：<strong>課程（Classes）、工作坊（Workshops）與商品（Products）</strong>。所有內容以 Markdown 檔案的形式存放在 GitHub 儲存庫中，後台提供一個圖形化介面讓您輕鬆新增、修改與刪除內容。</p>
 
     <h3>1.1 後台網址</h3>
-    <ul>
-      <li><strong>本機（開發機）：</strong><code>http://localhost:3000/outstatic</code></li>
-      <li><strong>正式網站：</strong>後台位於 <code>https://kalki-site.vercel.app/outstatic</code>（需先完成 GitHub OAuth 設定）。</li>
-    </ul>
+    <p>後台網址：<code>https://kalki-site.vercel.app/outstatic</code>，以您的 GitHub 帳號登入（見第 2、3 章）。</p>
 
     <h3>1.2 內容存放位置（與網站對應）</h3>
     <table>
@@ -189,6 +186,8 @@ const guideBody = `
       <tr><td>商品列表頁</td><td><code>/shop/energy-products</code></td><td><strong>Products</strong></td><td><code>outstatic/content/products/</code></td></tr>
       <tr><td>商品詳情頁</td><td><code>/shop/product/&lt;商品網址&gt;</code></td><td><strong>Products</strong></td><td><code>outstatic/content/products/</code></td></tr>
     </table>
+
+    <div class="box warn"><strong>請勿修改其他集合：</strong>後台左側還會看到 Events、NGO Projects、Shop Banners、Notices、Instructors 等集合，這些不屬於自行更新範疇（部分修改後不會在網站顯示，或會影響其他頁面）。如需更改這些內容，請聯絡開發人員代為處理。</div>
 
     <h3>1.3 更新內容的流程</h3>
     <ol>
@@ -201,51 +200,28 @@ const guideBody = `
   </div>
 
   <div class="section">
-    <h2>2. 第一次使用：登入設定（GitHub OAuth）</h2>
-    <p>網站後台透過 <strong>GitHub 帳號</strong>驗證身分，才能安全地修改內容。第一次使用前，需要建立一個 GitHub OAuth App 並設定環境變數。此步驟只需要做一次。</p>
-
-    <h3>2.1 建立 GitHub OAuth App</h3>
-    <ol>
-      <li>前往 <a href="https://github.com/settings/developers">GitHub Developer Settings</a>。</li>
-      <li>點擊 <strong>New OAuth App</strong>（新增應用程式）。</li>
-      <li>填寫下列欄位：
-        <table>
-          <tr><th>欄位</th><th>填寫內容</th></tr>
-          <tr><td>Application name</td><td>例如 <code>Kalki Wellness CMS</code></td></tr>
-          <tr><td>Homepage URL</td><td>本機測試：<code>http://localhost:3000</code>；正式環境：您的網站網址</td></tr>
-          <tr><td>Authorization callback URL</td><td><code>http://localhost:3000/api/outstatic/callback</code></td></tr>
-        </table>
-      </li>
-      <li>點擊 <strong>Register application</strong>。</li>
-      <li>畫面會顯示 <strong>Client ID</strong> 與 <strong>Client Secret</strong>，請複製保存（Client Secret 只會顯示一次，若遺失需重新產生）。</li>
-    </ol>
-
-    <h3>2.2 設定環境變數</h3>
-    <ol>
-      <li>在專案根目錄建立檔案 <code>.env.local</code>（如已存在則直接編輯）。</li>
-      <li>填入以下三個變數：
-        <pre><code>OST_GITHUB_ID=你的_Client_ID
-OST_GITHUB_SECRET=你的_Client_Secret
-OST_TOKEN_SECRET=任意32字元以上亂碼字串</code></pre>
-      </li>
-      <li>儲存檔案後，重新啟動開發伺服器（<code>npm run dev</code>）。</li>
-    </ol>
-    <div class="box warn"><strong>注意：</strong>此檔案含有機密資訊，請勿上傳到 GitHub（專案已設定 .gitignore 排除）。若在正式環境使用後台，也請設定相同的環境變數。</div>
+    <h2>2. 登入前準備</h2>
+    <p>後台透過 <strong>GitHub 帳號</strong>驗證身分。登入設定已由開發人員完成，您只需要：</p>
+    <ul>
+      <li>一個已獲授權的 <strong>GitHub 帳號</strong>（如尚未有，請聯絡開發人員邀請）。</li>
+      <li>建議為 GitHub 帳號開啟<strong>雙重驗證（2FA）</strong>，保障帳號安全。</li>
+      <li>不要與他人共用帳號；如需新增管理員，請聯絡開發人員。</li>
+    </ul>
+    <div class="box info"><strong>說明：</strong>後台沒有權限分級，登入後技術上可看到所有集合。請只操作 Classes、Workshops、Products 三個集合，其餘集合請勿修改（見 1.2）。</div>
   </div>
 
   <div class="section">
     <h2>3. 登入內容管理後台</h2>
     <ol>
-      <li><span class="stepnum">1</span>啟動開發伺服器：<code>npm run dev</code>（正式環境直接開啟網站網址）。</li>
-      <li><span class="stepnum">2</span>在瀏覽器開啟 <code>http://localhost:3000/outstatic</code>。</li>
-      <li><span class="stepnum">3</span>點擊 <strong>Sign in with GitHub</strong>，授權應用程式。</li>
-      <li><span class="stepnum">4</span>登入後即可看到左側的集合清單（<strong>Classes</strong>、<strong>Workshops</strong> 等）。</li>
+      <li><span class="stepnum">1</span>在瀏覽器開啟後台網址 <code>https://kalki-site.vercel.app/outstatic</code>。</li>
+      <li><span class="stepnum">2</span>點擊 <strong>Sign in with GitHub</strong>，以獲授權的 GitHub 帳號登入並授權。</li>
+      <li><span class="stepnum">3</span>登入後即可看到左側的集合清單，請只操作 <strong>Classes</strong>、<strong>Workshops</strong>、<strong>Products</strong>。</li>
     </ol>
     <div class="box info"><strong>後台介面導覽：</strong><br>
-      · 左側：集合清單（Classes、Workshops、Events、Products 等）<br>
+      · 左側：集合清單（只操作 Classes、Workshops、Products）<br>
       · 中央：目前集合的內容列表（草稿與已發布）<br>
       · 右上角：<strong>New Document</strong>（新增內容）按鈕</div>
-    <div class="box warn"><strong>尚未設定 OAuth 時：</strong>若未完成第 2 章設定，後台會顯示登入錯誤或無法使用，請先完成設定。</div>
+    <div class="box warn"><strong>無法登入時：</strong>請確認使用的是獲授權的 GitHub 帳號；如仍顯示登入錯誤，請聯絡開發人員，不要自行更改任何設定。</div>
   </div>
 
   <div class="section">
@@ -287,7 +263,7 @@ OST_TOKEN_SECRET=任意32字元以上亂碼字串</code></pre>
       <li><span class="stepnum">3</span>點擊畫面中的 <strong>Delete</strong>（刪除）按鈕。</li>
       <li><span class="stepnum">4</span>確認刪除後，該課程即自網站移除。</li>
     </ol>
-    <div class="box warn"><strong>注意：</strong>刪除會直接從 GitHub 儲存庫移除該內容檔案，刪除後無法在後台復原（GitHub 提交歷史中仍可找回，但需開發人員協助）。</div>
+    <div class="box warn"><strong>注意：</strong>刪除會直接從 GitHub 儲存庫移除該內容檔案，刪除後無法在後台復原（GitHub 提交歷史中仍可找回，但需開發人員協助）。建議刪除前先改為<strong>草稿</strong>狀態確認網站顯示無誤，確定不再需要才刪除。</div>
 
     <h3>4.4 課程欄位說明</h3>
     <table class="field-table">
@@ -357,6 +333,7 @@ OST_TOKEN_SECRET=任意32字元以上亂碼字串</code></pre>
   <div class="section">
     <h2>6. 商品頁（/shop）內容管理</h2>
     <p>商品頁分為兩層：<strong>商品列表頁</strong>（<code>/shop/energy-products</code>）以卡片形式展示商品，包含名稱、價格與封面圖；<strong>商品詳情頁</strong>（<code>/shop/product/&lt;商品網址&gt;</code>）展示完整資訊，包括貨號、圖片輪播、影片與詳細描述。本節說明如何在後台管理商品。</p>
+    <div class="box info"><strong>說明：</strong>商店主頁（<code>/shop</code>）的宣傳橫幅與商品詳情頁的「送貨及須知」不屬於自行更新範疇，如需更改請聯絡開發人員。</div>
 
     <h3>6.1 新增一筆商品</h3>
     <ol>
@@ -366,12 +343,16 @@ OST_TOKEN_SECRET=任意32字元以上亂碼字串</code></pre>
         <ul>
           <li><strong>Product Name（Title）</strong>：商品名稱，例如「冥想香薰滾珠精油」。</li>
           <li><strong>Price</strong>：價格，例如「HKD$ 150」。</li>
-          <li><strong>Description</strong>：商品簡介（列表卡片與搜尋依據）。</li>
-          <li><strong>Category</strong>：商品分類，例如「空間及個人能量用品」。</li>
+          <li><strong>Description</strong>：商品簡介文字（用於列表頁搜尋；詳情頁沒有 Content 時亦會顯示）。列表卡片只顯示名稱、價格與封面圖，不顯示此欄位。</li>
+          <li><strong>商品簡介（選填）</strong>：顯示於詳情頁產品描述上方的一段簡介。</li>
+          <li><strong>使用方法／成份／保存須知（選填）</strong>：分別顯示於詳情頁對應的資訊區塊，未填寫則不顯示。</li>
+          <li><strong>Category</strong>：商品分類，例如「空間及個人能量用品」。請使用既有分類名稱，寫法不同會多出一個篩選分類。</li>
           <li><strong>Cover Image（選填）</strong>：商品封面圖（列表卡片與詳情頁輪播第一張）。</li>
           <li><strong>貨號（Product Code，選填）</strong>：商品編號，例如「EP-002」，顯示於詳情頁。</li>
           <li><strong>額外圖片（選填）</strong>：多張圖片網址，以英文逗號分隔，會在詳情頁組成圖片輪播。</li>
           <li><strong>影片網址（選填）</strong>：影片網址，以英文逗號分隔。</li>
+          <li><strong>Member Price（會員價，選填）</strong>：顯示於詳情頁價格下方，例如「HKD$ 120」。</li>
+          <li><strong>Origin（產地，選填）</strong>：顯示於詳情頁「產地：」一行，例如「秘魯」。</li>
           <li><strong>Content（下方編輯器）</strong>：完整的商品描述，支援 Markdown 格式（顯示於詳情頁「產品描述」）。</li>
         </ul>
       </li>
@@ -395,7 +376,7 @@ OST_TOKEN_SECRET=任意32字元以上亂碼字串</code></pre>
       <li><span class="stepnum">2</span>點擊想刪除的商品標題進入編輯畫面。</li>
       <li><span class="stepnum">3</span>點擊 <strong>Delete</strong>（刪除）按鈕並確認。</li>
     </ol>
-    <div class="box warn"><strong>注意：</strong>刪除會直接從 GitHub 儲存庫移除該商品檔案，刪除後無法在後台復原（GitHub 提交歷史中仍可找回，但需開發人員協助）。</div>
+    <div class="box warn"><strong>注意：</strong>刪除會直接從 GitHub 儲存庫移除該商品檔案，刪除後無法在後台復原（GitHub 提交歷史中仍可找回，但需開發人員協助）。建議刪除前先改為<strong>草稿</strong>狀態確認網站顯示無誤，確定不再需要才刪除。</div>
 
     <h3>6.4 商品欄位說明</h3>
     <table class="field-table">
@@ -403,14 +384,21 @@ OST_TOKEN_SECRET=任意32字元以上亂碼字串</code></pre>
       <tr><td>Product Name（Title）</td><td>卡片標題與詳情頁標題</td><td><span class="req">必填</span></td><td>冥想香薰滾珠精油</td></tr>
       <tr><td>Price</td><td>卡片與詳情頁價格</td><td>選填</td><td>HKD$ 150</td></tr>
       <tr><td>Description</td><td>列表頁搜尋依據（詳情頁無 Content 時顯示）</td><td>選填</td><td>純露噴霧結合了聖木與鼠尾草的精華…</td></tr>
+      <tr><td>商品簡介</td><td>詳情頁產品描述上方</td><td>選填</td><td>淨化空間與氣場的天然聖木…</td></tr>
+      <tr><td>使用方法</td><td>詳情頁「使用方法」區塊（未填寫則不顯示）</td><td>選填</td><td>點燃後輕揮煙霧…</td></tr>
+      <tr><td>成份</td><td>詳情頁「成份」區塊（未填寫則不顯示）</td><td>選填</td><td>天然聖木</td></tr>
+      <tr><td>保存須知</td><td>詳情頁「保存須知」區塊（未填寫則不顯示）</td><td>選填</td><td>存放於陰涼乾燥處</td></tr>
       <tr><td>Category</td><td>列表頁分類篩選、詳情頁麵包屑</td><td>選填</td><td>空間及個人能量用品</td></tr>
       <tr><td>Cover Image</td><td>卡片封面圖與詳情頁輪播</td><td>選填</td><td>商品封面圖</td></tr>
       <tr><td>貨號（Product Code）</td><td>詳情頁「貨號：」一行</td><td>選填</td><td>EP-002</td></tr>
       <tr><td>額外圖片（Images）</td><td>詳情頁圖片輪播（逗號分隔）</td><td>選填</td><td>/images/…, /images/…</td></tr>
       <tr><td>影片網址（Videos）</td><td>詳情頁圖片輪播中的影片</td><td>選填</td><td>https://…, https://…</td></tr>
-      <tr><td>Content（編輯器）</td><td>詳情頁「產品描述」區塊（Markdown）</td><td>選填</td><td>使用方法、保存方法…</td></tr>
+      <tr><td>Member Price（會員價）</td><td>詳情頁價格下方「會員價：」一行</td><td>選填</td><td>HKD$ 120</td></tr>
+      <tr><td>Origin（產地）</td><td>詳情頁「產地：」一行</td><td>選填</td><td>秘魯</td></tr>
+      <tr><td>Content（編輯器）</td><td>詳情頁「產品描述」區塊（Markdown）</td><td>選填</td><td>完整的商品故事與說明…</td></tr>
     </table>
     <div class="box tip"><strong>小提醒：</strong>上傳圖片時，<strong>Cover Image</strong> 欄位會把圖片存入 <code>public/images/</code>；若要製作圖片輪播，請在「額外圖片」欄位貼上圖片網址（多張以英文逗號分隔）。詳細操作見 6.5。</div>
+    <div class="box info"><strong>格式約定：</strong>價格請統一寫法（例如 <code>HKD$ 150</code>，會員價相同）；Category 請沿用既有分類名稱；封面圖建議直向 3:4 比例（例如 900 × 1200 像素），列表卡片顯示效果最佳。</div>
 
     <h3>6.5 如何加入多張圖片與影片（輪播）</h3>
     <p>商品詳情頁的圖片區支援<strong>多張圖片輪播</strong>與<strong>影片播放</strong>。請依以下步驟操作：</p>
@@ -442,6 +430,7 @@ OST_TOKEN_SECRET=任意32字元以上亂碼字串</code></pre>
       <li><span class="stepnum">3</span>部署平台（如 Vercel）偵測到新的 Commit，自動重新建置。</li>
       <li><span class="stepnum">4</span>建置完成（約 1–3 分鐘）後，網站即顯示最新內容。</li>
     </ol>
+    <div class="box tip"><strong>發布後檢查清單：</strong>① 等待約 1–3 分鐘；② 開啟對應頁面（/classes、/workshops 或 /shop）重新整理，確認內容正確顯示；③ 如有錯誤，回到後台修正後再次 Publish；④ 超過 5 分鐘仍未更新，請聯絡開發人員。</div>
 
     <h3>7.2 只有「已發布」的內容會顯示</h3>
     <p>課程、工作坊與商品頁面都只會讀取 <code>status: published</code> 的內容。草稿（draft）狀態的內容只會出現在後台，不會顯示於網站。</p>
@@ -496,10 +485,10 @@ OST_TOKEN_SECRET=任意32字元以上亂碼字串</code></pre>
     <p>可以。只要瀏覽器能開啟後台網址並能以 GitHub 登入，就能管理內容。建議使用電腦操作以獲得較佳體驗。</p>
 
     <h3>Q5. 新增內容時，後台沒有某些欄位？</h3>
-    <p>這些欄位由集合的 Schema 定義（例如 <code>outstatic/content/products/schema.json</code>）。若欄位未顯示，可請開發人員在 Schema 中加入，或直接編輯內容檔案的 frontmatter。</p>
+    <p>欄位由開發人員預先定義。若您需要的欄位未有顯示，請聯絡開發人員加入，不要自行更改後台以外的設定。</p>
 
-    <h3>Q6. 可以直接編輯 Markdown 檔案嗎？</h3>
-    <p>可以。所有內容都是 Markdown 檔案，位於 <code>outstatic/content/classes/</code>、<code>outstatic/content/workshops/</code> 與 <code>outstatic/content/products/</code>。直接編輯後 Commit 到 GitHub 同樣會觸發網站更新，但建議以 <strong>後台操作為主</strong>，避免格式錯誤。</p>
+    <h3>Q6. 可以直接編輯網站檔案嗎？</h3>
+    <p>不建議。請一律經<strong>後台</strong>新增／修改並點擊 Publish，內容才會正確同步到網站；直接編輯檔案可能不會顯示，甚至造成格式錯誤。</p>
 
     <div class="box info"><strong>需要協助？</strong><br>若遇到後台無法登入、建置失敗或需要調整版面，請聯絡網站開發人員。內容更新（新增／修改／刪除課程、工作坊與商品）可由您自行完成。</div>
 

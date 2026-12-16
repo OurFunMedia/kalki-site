@@ -11,10 +11,6 @@
       "title": "Price",
       "fieldType": "String"
     },
-    "purchaseLink": {
-      "title": "Purchase Link",
-      "fieldType": "String"
-    },
     "description": {
       "title": "Description",
       "fieldType": "Text"
