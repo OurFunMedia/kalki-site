@@ -1,6 +1,6 @@
 {
-  "commit": "6088472ccdf55655df9154a2d3ab4e1e01505a83",
-  "generated": "2026-12-21T11:02:01.319Z",
+  "commit": "9d5314f6972d7e147e4202967481907053366f24",
+  "generated": "2026-12-21T11:18:39.180Z",
   "metadata": [
     {
       "__outstatic": {
@@ -197,27 +197,6 @@
       "slug": "spray-sage-set",
       "status": "draft",
       "title": "聖木鼠尾草噴霧+鼠尾草套裝"
-    },
-    {
-      "__outstatic": {
-        "commit": "7d49124f57ee3be9f4e827703971ade3c2d9d4da",
-        "hash": "1405395623",
-        "path": "outstatic/content/events/charity-yoga.md"
-      },
-      "author": {
-        "name": "Kalki Yoga",
-        "picture": "https://avatars.githubusercontent.com/u/1?v=4"
-      },
-      "category": "Charity",
-      "collection": "events",
-      "coverImage": "",
-      "date": "2024-04-20",
-      "description": "我們會將當日所有課程收益捐贈給流浪動物之家。",
-      "location": "Kalki Studio",
-      "publishedAt": "2024-02-05T10:00:00.000Z",
-      "slug": "charity-yoga",
-      "status": "draft",
-      "title": "慈善瑜伽日 Charity Yoga Day (測試)"
     },
     {
       "__outstatic": {
@@ -439,6 +418,27 @@
       "status": "published",
       "time": "逢星期一 11:30-12:30 pm",
       "title": "Vinyasa Yoga 流瑜伽"
+    },
+    {
+      "__outstatic": {
+        "commit": "9d5314f6972d7e147e4202967481907053366f24",
+        "hash": "1028667708",
+        "path": "outstatic/content/events/charity-yoga.md"
+      },
+      "author": {
+        "name": "Kalki Yoga",
+        "picture": "https://avatars.githubusercontent.com/u/1?v=4"
+      },
+      "category": "Charity",
+      "collection": "events",
+      "coverImage": "",
+      "date": "2024-04-20",
+      "description": "我們會將當日所有課程收益捐贈給流浪動物之家。",
+      "location": "Kalki Studio",
+      "publishedAt": "2024-02-05T10:00:00.000Z",
+      "slug": "charity-yoga",
+      "status": "published",
+      "title": "慈善瑜伽日 Charity Yoga Day (測試)"
     }
   ]
 }
