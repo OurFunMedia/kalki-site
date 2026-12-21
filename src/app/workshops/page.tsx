@@ -45,7 +45,7 @@ export default async function WorkshopsPage() {
 
                     {workshops.map(workshop => (
                         <div key={workshop.slug} className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-stone-100 flex flex-col md:flex-row gap-6 items-start">
-                            <div className="aspect-square w-full md:w-56 shrink-0 bg-stone-200 rounded-xl overflow-hidden relative">
+                            <div className="aspect-square w-full md:w-84 shrink-0 bg-stone-200 rounded-xl overflow-hidden relative">
                                 {workshop.coverImage ? (
                                     <img src={workshop.coverImage} alt={workshop.title} className="w-full h-full object-cover" />
                                 ) : (
