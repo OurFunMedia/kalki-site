@@ -250,7 +250,7 @@ const guideBody = `
           <li><strong>Duration</strong>：課程長度，例如「60 min」。</li>
           <li><strong>Intensity</strong>：強度，例如「★★☆☆☆」。</li>
           <li><strong>正文編輯器（選填）</strong>：Title 下方沒有標籤的大編輯區。目前課堂頁不會顯示正文，詳細課程說明請寫在 Description；正文僅作內部紀錄／日後擴充。</li>
-          <li><strong>Cover Image（選填）</strong>：在欄位區（與 Duration、Intensity 同一區）上傳課程代表圖，會顯示在課程卡片上方；未上傳時顯示佔位圖。</li>
+          <li><strong>Cover Image（選填）</strong>：在欄位區（與 Duration、Intensity 同一區）上傳課程代表圖，會以正方形顯示在課程卡片上方（建議正方形圖片，例如 1080×1080；非正方形會自動裁切填滿）；未上傳時顯示佔位圖。</li>
         </ul>
       </li>
       <li><span class="stepnum">4</span>點擊 <strong>Publish</strong>（發布）按鈕。</li>
@@ -285,7 +285,7 @@ const guideBody = `
       <tr><td>Duration</td><td>卡片右上角標籤</td><td>選填</td><td>60 min</td></tr>
       <tr><td>Intensity</td><td>卡片「強度:」一行</td><td>選填</td><td>★★☆☆☆</td></tr>
       <tr><td>正文編輯器</td><td>（課堂頁未顯示；位於 Title 下方，沒有標籤，詳細說明請寫在 Description）</td><td>選填</td><td>內部紀錄／擴充</td></tr>
-      <tr><td>Cover Image</td><td>卡片上方封面圖（未上傳時顯示佔位圖）</td><td>選填</td><td>課程代表圖</td></tr>
+      <tr><td>Cover Image</td><td>卡片上方正方形封面圖（建議 1080×1080，未上傳時顯示佔位圖）</td><td>選填</td><td>課程代表圖</td></tr>
     </table>
     <div class="box tip"><strong>小提醒：</strong>每張課程卡底部會自動顯示「Book Now 立即報名」WhatsApp 按鈕，點擊後會開啟 WhatsApp 並預填「本人想預約（課程名稱）課堂」，無需另外設定。</div>
   </div>
