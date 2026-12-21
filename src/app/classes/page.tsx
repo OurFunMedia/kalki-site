@@ -63,7 +63,7 @@ export default async function ClassesPage() {
                     {classes.length === 0 && <p className="text-center w-full col-span-3 text-stone-500">暫無課程資料</p>}
                     {classes.map((cls) => (
                         <div key={cls.slug} className="group bg-white p-6 rounded-2xl shadow-sm hover:shadow-lg transition-all border border-stone-100 duration-500 flex flex-col">
-                            <div className="h-56 bg-stone-200 rounded-xl mb-6 overflow-hidden relative">
+                            <div className="aspect-square w-full bg-stone-200 rounded-xl mb-6 overflow-hidden relative">
                                 {cls.coverImage ? (
                                     <img src={cls.coverImage} alt={cls.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                                 ) : (
