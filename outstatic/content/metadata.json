@@ -1,6 +1,6 @@
 {
-  "commit": "286e9dd82deb3fe67af80e37fa9be83934a1108f",
-  "generated": "2026-12-21T10:14:38.371Z",
+  "commit": "c1c07145f15347978dc2d999b093b4e6d2d70efe",
+  "generated": "2026-12-21T10:15:48.410Z",
   "metadata": [
     {
       "__outstatic": {
@@ -439,9 +439,9 @@
     },
     {
       "__outstatic": {
-        "commit": "286e9dd82deb3fe67af80e37fa9be83934a1108f",
-        "hash": "2412113645",
-        "path": "outstatic/content/classes/ce-shi-shi-fan-2.mdx"
+        "commit": "c1c07145f15347978dc2d999b093b4e6d2d70efe",
+        "hash": "2585446181",
+        "path": "outstatic/content/classes/yoga.mdx"
       },
       "author": {
         "name": "Bella ",
@@ -454,7 +454,7 @@
       "instructor": "Kay Ku ",
       "intensity": "★☆☆☆☆",
       "publishedAt": "2026-01-20T10:19:44.687Z",
-      "slug": "ce-shi-shi-fan-2",
+      "slug": "yoga",
       "status": "published",
       "time": "逢星期五 7:30-8:30 pm ",
       "title": "Vinyasa Yoga 流瑜伽 "
