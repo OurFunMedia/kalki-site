@@ -39,8 +39,9 @@ async function getMembers(): Promise<Member[]> {
 
 export default async function InstructorsPage() {
     const members = await getMembers()
-    const founders = members.filter(m => m.category === '創辦人')
-    const instructors = members.filter(m => m.category !== '創辦人')
+    const isFounder = (m: Member) => (m.category || '').trim().includes('創辦')
+    const founders = members.filter(isFounder)
+    const instructors = members.filter(m => !isFounder(m))
 
     return (
         <div className="min-h-screen pt-24 px-6 md:px-12 bg-cream text-charcoal">

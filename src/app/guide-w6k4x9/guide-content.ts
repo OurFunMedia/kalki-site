@@ -166,6 +166,7 @@ const guideBody = `
           <li>新增一篇文章</li>
           <li>修改／刪除文章</li>
           <li>文章欄位說明</li>
+          <li>在文章加入相片與表格</li>
         </ol>
       </li>
       <li>導師頁（/ourteam）內容管理
@@ -515,20 +516,21 @@ const guideBody = `
       <li><span class="stepnum">3</span>部署平台（如 Vercel）偵測到新的 Commit，自動重新建置。</li>
       <li><span class="stepnum">4</span>建置完成（約 1–3 分鐘）後，網站即顯示最新內容。</li>
     </ol>
-    <div class="box tip"><strong>發布後檢查清單：</strong>① 等待約 1–3 分鐘；② 開啟對應頁面（/classes、/workshops、/shop 或 /blog）重新整理，確認內容正確顯示；③ 如有錯誤，回到後台修正後再次 Publish；④ 超過 5 分鐘仍未更新，請聯絡開發人員。</div>
+    <div class="box tip"><strong>發布後檢查清單：</strong>① 等待約 1–3 分鐘；② 開啟對應頁面（/classes、/workshops、/shop、/blog 或 /ourteam）重新整理，確認內容正確顯示；③ 如有錯誤，回到後台修正後再次 Publish；④ 超過 5 分鐘仍未更新，請聯絡開發人員。</div>
 
     <h3>9.2 只有「已發布」的內容會顯示</h3>
-    <p>課程、工作坊、商品與 Blog 頁面都只會讀取 <code>status: published</code> 的內容。草稿（draft）狀態的內容只會出現在後台，不會顯示於網站。</p>
+    <p>課程、工作坊、商品、Blog 與導師頁面都只會讀取 <code>status: published</code> 的內容。草稿（draft）狀態的內容只會出現在後台，不會顯示於網站。</p>
 
     <h3>9.3 排序規則</h3>
-    <p>課程、工作坊、商品與 Blog 文章依「發布時間（publishedAt）」由新到舊排列。最新的會顯示在最上方。</p>
-    <div class="box info"><strong>如何調整顯示順序？</strong><br>在後台編輯內容，修改其發布時間欄位（publishedAt），較新的時間會排在前面。此欄位若後台未直接顯示，可請開發人員協助調整，或改以編輯內容後重新發布處理。</div>
+    <p>課程、工作坊、商品與 Blog 文章依「發布時間（publishedAt）」由新到舊排列，最新的顯示在最上方。<strong>導師頁例外</strong>：依每位成員的「Display Order（顯示次序）」數字由小到大排列，改發布時間不會影響導師次序。</p>
+    <div class="box info"><strong>如何調整顯示順序？</strong><br>課程、工作坊、商品與 Blog：在後台編輯內容，修改其發布時間欄位（publishedAt），較新的時間會排在前面。導師頁：在 Team 集合修改每位成員的 Display Order 數字，數字越小越前。</div>
 
     <h3>9.4 上傳圖片</h3>
     <ul>
-      <li>在編輯畫面的 <strong>Cover Image</strong> 欄位可上傳圖片，Outstatic 會將圖片存入 <code>public/images/</code>。</li>
+      <li>在編輯畫面的 <strong>Cover Image</strong> 欄位（導師頁為 <strong>Photo</strong> 欄位）可上傳圖片，Outstatic 會將圖片存入 <code>public/images/</code>。</li>
       <li>課程的封面圖會顯示在課程卡片上方；未上傳封面圖的課程會顯示佔位圖（Image 區塊）。</li>
       <li>商品的封面圖與額外圖片會直接顯示於列表頁與詳情頁輪播，無需額外調整程式碼。</li>
+      <li>導師相片（Photo）會顯示在導師頁：創辦人為 4:5 直向大圖，導師為正方形相；未上傳時顯示佔位圖。</li>
     </ul>
   </div>
 
@@ -536,21 +538,26 @@ const guideBody = `
     <h2>10. 備用資料（Fallback）機制說明</h2>
     <p>為避免 CMS 尚未設定或沒有內容時網站一片空白，程式內建了備用資料機制。了解它可避免誤會。</p>
 
-    <h3>9.1 課堂頁（Classes）</h3>
+    <h3>10.1 課堂頁（Classes）</h3>
     <ul>
       <li>當 <strong>Classes 集合中沒有任何已發布的內容</strong>時，頁面會顯示程式內建的 3 筆示範課程（Hatha Flow、Vinyasa、Yin Yoga）。</li>
       <li>只要您在後台發布 <strong>至少一筆</strong>課程，頁面就會改為顯示 CMS 中的真實內容（示範課程不再出現）。</li>
     </ul>
 
-    <h3>9.2 培訓及工作坊頁（Workshops）</h3>
+    <h3>10.2 培訓及工作坊頁（Workshops）</h3>
     <ul>
       <li>培訓及工作坊頁<strong>沒有</strong>內建的備用資料。當 Workshops 集合中沒有任何已發布的內容時，頁面會顯示「目前沒有即將舉辦的工作坊」空狀態訊息。</li>
     </ul>
 
-    <h3>9.3 商品頁（Products）</h3>
+    <h3>10.3 商品頁（Products）</h3>
     <ul>
       <li>商品列表頁（<code>/shop/energy-products</code>）<strong>沒有</strong>內建的備用資料。當 Products 集合中沒有任何已發布的內容時，頁面會顯示「找不到相關商品」空狀態訊息，屬正常現象。</li>
       <li>商店主頁（<code>/shop</code>）的宣傳橫幅若無已發布的「商店橫幅（Shop Banners）」內容，會顯示程式內建的示範橫幅。</li>
+    </ul>
+    <h3>10.4 Blog 與導師頁（Blog / Team）</h3>
+    <ul>
+      <li>Blog <strong>沒有</strong>備用資料，沒有已發布文章時顯示「目前尚未有文章」空狀態。</li>
+      <li>導師頁<strong>有</strong>備用名單：當 Team 集合中沒有任何已發布成員時，網站會顯示程式內建的六位成員名單；只要發布至少一位成員，即改為顯示後台內容。</li>
     </ul>
     <div class="box warn"><strong>重要：</strong>若在課堂頁（Classes）看到示範課程（Hatha Flow、Vinyasa、Yin Yoga），表示該集合目前沒有已發布的真實內容 —— 請在後台發布一筆真實課程，示範項目即會消失。</div>
   </div>
@@ -561,7 +568,7 @@ const guideBody = `
     <p>請確認：① 內容狀態為「已發布（published）」；② 部署平台已成功完成建置（約需 1–3 分鐘）；③ 若部署失敗，GitHub 儲存庫或部署平台的記錄中會有錯誤訊息，可請開發人員查看。</p>
 
     <h3>Q2. 為什麼網站顯示的內容和我後台看到的不同？</h3>
-    <p>最可能的原因：網站顯示的是「備用資料」（第 10 章）。當後台 Classes 集合沒有已發布內容時，網站會顯示內建的示範課程（Hatha Flow、Vinyasa、Yin Yoga）。請在後台發布一筆真實課程。培訓及工作坊頁與商品列表頁則無此機制，沒有已發布內容時會顯示空狀態訊息。</p>
+    <p>最可能的原因：網站顯示的是「備用資料」（第 10 章）。當後台 Classes 集合沒有已發布內容時，網站會顯示內建的示範課程（Hatha Flow、Vinyasa、Yin Yoga）。請在後台發布一筆真實課程。導師頁同樣有備用名單（Team 集合沒有已發布成員時顯示內建六位成員）。培訓及工作坊頁、商品列表頁與 Blog 則無此機制，沒有已發布內容時會顯示空狀態訊息。</p>
 
     <h3>Q3. 刪除了內容，可以復原嗎？</h3>
     <p>後台刪除會直接移除 GitHub 中的檔案，無法在後台復原。但由於內容都儲存在 GitHub，開發人員可以從提交歷史（git history）找回被刪除的檔案。</p>
@@ -575,7 +582,7 @@ const guideBody = `
     <h3>Q6. 可以直接編輯網站檔案嗎？</h3>
     <p>不建議。請一律經<strong>後台</strong>新增／修改並點擊 Publish，內容才會正確同步到網站；直接編輯檔案可能不會顯示，甚至造成格式錯誤。</p>
 
-    <div class="box info"><strong>需要協助？</strong><br>若遇到後台無法登入、建置失敗或需要調整版面，請聯絡網站開發人員。內容更新（新增／修改／刪除課程、工作坊與商品）可由您自行完成。</div>
+    <div class="box info"><strong>需要協助？</strong><br>若遇到後台無法登入、建置失敗或需要調整版面，請聯絡網站開發人員。內容更新（新增／修改／刪除課程、工作坊、商品、Blog 文章與導師資料）可由您自行完成。</div>
 
     <p class="footnote">本指南對應專案：OurFunMedia/kalki-site ・ 技術棧：Next.js 16 + Outstatic CMS 2.x<br>版權所有 © Kalki Wellness</p>
   </div>
