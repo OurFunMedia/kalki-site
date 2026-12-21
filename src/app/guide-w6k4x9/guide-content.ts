@@ -301,6 +301,7 @@ const guideBody = `
       <li><span class="stepnum">3</span>填寫欄位（必填欄位見 5.4 說明）：
         <ul>
           <li><strong>Title</strong>：工作坊名稱。</li>
+          <li><strong>Instructor（導師，選填）</strong>：導師名稱，會顯示在日期之前。</li>
           <li><strong>Date &amp; Time</strong>：日期與時間，例如「2026-09-12 14:00–17:00」。</li>
           <li><strong>Location</strong>：地點，例如「Kalki Studio」。</li>
           <li><strong>Price</strong>：費用，例如「HK$ 880」。</li>
@@ -333,6 +334,7 @@ const guideBody = `
     <table class="field-table">
       <tr><th>欄位</th><th>顯示位置</th><th>必填</th><th>範例</th></tr>
       <tr><td>Title</td><td>工作坊標題</td><td><span class="req">必填</span></td><td>脈輪淨化工作坊</td></tr>
+      <tr><td>Instructor（導師）</td><td>🧘 導師名稱（顯示在日期之前，未填不顯示）</td><td>選填</td><td>Samantha Ho</td></tr>
       <tr><td>Date &amp; Time</td><td>📅 日期時間</td><td>選填</td><td>2026-09-12 14:00–17:00</td></tr>
       <tr><td>Location</td><td>📍 地點</td><td>選填</td><td>Kalki Studio</td></tr>
       <tr><td>Price</td><td>💲 費用</td><td>選填</td><td>HK$ 880</td></tr>

@@ -5,6 +5,7 @@ import Link from 'next/link';
 
 type Workshop = {
     title: string
+    instructor?: string
     date: string
     location: string
     price: string
@@ -18,7 +19,7 @@ async function getWorkshops() {
     const db = await load()
     const workshops = await db
         .find({ collection: 'workshops', status: 'published' })
-        .project(['title', 'date', 'location', 'price', 'registrationLink', 'description', 'coverImage', 'slug'])
+        .project(['title', 'instructor', 'date', 'location', 'price', 'registrationLink', 'description', 'coverImage', 'slug'])
         .sort({ publishedAt: -1 })
         .toArray()
     
@@ -55,6 +56,7 @@ export default async function WorkshopsPage() {
                                 <span className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-bold tracking-wider rounded-full uppercase">Workshop</span>
                                 <h3 className="text-2xl font-serif text-charcoal">{workshop.title}</h3>
                                 <div className="flex flex-wrap gap-4 text-sm text-stone-500 font-medium font-sans">
+                                    {workshop.instructor && <span className="flex items-center gap-1">🧘 導師：{workshop.instructor}</span>}
                                     <span className="flex items-center gap-1">📅 {workshop.date}</span>
                                     <span className="flex items-center gap-1">📍 {workshop.location}</span>
                                     <span className="flex items-center gap-1">💲 {workshop.price}</span>
