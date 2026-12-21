@@ -1,6 +1,6 @@
 {
-  "commit": "8b2dce0b811d30d63a25838416e45f524743b5c9",
-  "generated": "2026-12-21T09:53:44.667Z",
+  "commit": "7ff654837e70fd277d71e428a0849df6ae115482",
+  "generated": "2026-12-21T10:00:37.755Z",
   "metadata": [
     {
       "__outstatic": {
@@ -439,8 +439,8 @@
     },
     {
       "__outstatic": {
-        "commit": "8b2dce0b811d30d63a25838416e45f524743b5c9",
-        "hash": "3396870642",
+        "commit": "7ff654837e70fd277d71e428a0849df6ae115482",
+        "hash": "1232859656",
         "path": "outstatic/content/classes/ce-shi-shi-fan-2.mdx"
       },
       "author": {
@@ -455,7 +455,7 @@
       "intensity": "★☆☆☆☆",
       "publishedAt": "2026-01-20T10:19:44.687Z",
       "slug": "ce-shi-shi-fan-2",
-      "status": "draft",
+      "status": "published",
       "time": "逢星期五 7-8:00 pm ",
       "title": "Vinyasa Yoga 流瑜伽 "
     }
