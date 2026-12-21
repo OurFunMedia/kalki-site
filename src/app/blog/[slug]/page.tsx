@@ -118,6 +118,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                             ul: ({ children }) => <ul className="list-disc pl-6 mb-5 space-y-2">{children}</ul>,
                             ol: ({ children }) => <ol className="list-decimal pl-6 mb-5 space-y-2">{children}</ol>,
                             a: ({ href, children }) => <a href={href} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 hover:opacity-80">{children}</a>,
+                            pre: ({ children }) => <pre className="bg-sand rounded-xl p-5 my-6 overflow-x-auto text-sm leading-relaxed">{children}</pre>,
+                            code: ({ children }) => <code className="bg-sand px-1.5 py-0.5 rounded text-sm">{children}</code>,
                             blockquote: ({ children }) => <blockquote className="border-l-2 border-primary/40 pl-5 my-6 text-stone-600">{children}</blockquote>,
                             table: ({ children }) => (
                                 <div className="overflow-x-auto my-6 rounded-xl border border-stone-200">
