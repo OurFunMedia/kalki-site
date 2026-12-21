@@ -17,6 +17,15 @@ type BlogPost = {
     slug: string
 }
 
+export async function generateStaticParams() {
+    const db = await load()
+    const posts = await db
+        .find({ collection: 'blog', status: 'published' })
+        .project(['slug'])
+        .toArray() as unknown as { slug: string }[]
+    return posts.map((post) => ({ slug: post.slug }))
+}
+
 async function getPost(slug: string) {
     const db = await load()
     const post = await db

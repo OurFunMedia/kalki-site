@@ -2,6 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   transpilePackages: ['outstatic', 'transliteration'],
+  outputFileTracingIncludes: {
+    '/blog/[slug]': ['./outstatic/content/**/*'],
+  },
   async redirects() {
     return [
       {
