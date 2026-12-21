@@ -463,7 +463,8 @@ const guideBody = `
     <h3>7.4 在文章加入相片與表格</h3>
     <ul>
       <li><strong>相片：</strong>在正文編輯器中把游標放到想插入的位置，使用編輯器的圖片功能上傳或插入相片；相片在文章頁會全闊顯示並帶圓角。封面圖（Cover Image）則顯示在列表卡片及文章頁頂部。</li>
-      <li><strong>表格：</strong>在正文中以以下格式輸入（每一行是一列，用 <code>|</code> 分隔欄位，第二行是分隔線）：</li>
+      <li><strong>表格（首選）：</strong>正文是富文本格式編輯器，在新一行輸入 <code>/</code> 打開插入選單，選擇「表格」即插入 3×3 連表頭表格，點入每一格打字即可。選取文字亦可使用格式工具列（粗體、斜體、底線、顏色、連結等），插入選單亦可加標題、清單、引言、分隔線與 YouTube 影片。</li>
+      <li><strong>表格（後備，Markdown 格式）：</strong>亦可在正文中以以下格式輸入（每一行是一列，用 <code>|</code> 分隔欄位，第二行是分隔線）：</li>
     </ul>
     <pre style="background:#f5f0eb;padding:16px;border-radius:8px;overflow-x:auto;font-size:14px;">| 課堂 | 時間 | 導師 |
 | --- | --- | --- |
