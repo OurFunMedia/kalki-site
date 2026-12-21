@@ -1,6 +1,6 @@
 {
-  "commit": "2c0b555d6b396eb727741a9fe7d09a2a037085fa",
-  "generated": "2026-12-21T10:05:42.910Z",
+  "commit": "286e9dd82deb3fe67af80e37fa9be83934a1108f",
+  "generated": "2026-12-21T10:14:38.371Z",
   "metadata": [
     {
       "__outstatic": {
@@ -417,28 +417,6 @@
     },
     {
       "__outstatic": {
-        "commit": "7ff654837e70fd277d71e428a0849df6ae115482",
-        "hash": "1232859656",
-        "path": "outstatic/content/classes/ce-shi-shi-fan-2.mdx"
-      },
-      "author": {
-        "name": "Bella ",
-        "picture": "https://avatars.githubusercontent.com/u/289161950?v=4"
-      },
-      "collection": "classes",
-      "coverImage": "/images/products/dscf8119-QwMD.jpg",
-      "description": "Vinyasa Yoga 流瑜伽 ",
-      "duration": "60 min",
-      "instructor": "Kay Ku ",
-      "intensity": "★☆☆☆☆",
-      "publishedAt": "2026-01-20T10:19:44.687Z",
-      "slug": "ce-shi-shi-fan-2",
-      "status": "published",
-      "time": "逢星期五 7-8:00 pm ",
-      "title": "Vinyasa Yoga 流瑜伽 "
-    },
-    {
-      "__outstatic": {
         "commit": "2c0b555d6b396eb727741a9fe7d09a2a037085fa",
         "hash": "2955667665",
         "path": "outstatic/content/classes/vinyasa-yoga.mdx"
@@ -458,6 +436,28 @@
       "status": "published",
       "time": "逢星期一 11:30–12:30 p.m",
       "title": "Vinyasa Yoga 流瑜伽"
+    },
+    {
+      "__outstatic": {
+        "commit": "286e9dd82deb3fe67af80e37fa9be83934a1108f",
+        "hash": "2412113645",
+        "path": "outstatic/content/classes/ce-shi-shi-fan-2.mdx"
+      },
+      "author": {
+        "name": "Bella ",
+        "picture": "https://avatars.githubusercontent.com/u/289161950?v=4"
+      },
+      "collection": "classes",
+      "coverImage": "/images/products/dscf8119-QwMD.jpg",
+      "description": "課堂為初學者以設，在基礎的流瑜伽中協助初學者探索身體，從而增加身體和肌肉關節的覺知，強化身心並建立身心穩定度。\n\n課堂特色\n\n-動感流暢：具節奏及連貫性，帶動全身肌群和內核心參與\n\n-穩定鍛鍊：設有核心與腳步的穩定練習，一步一步為初學者建立對自我身體的自信。\n\n-穩固練習 ：適合尋求基礎體式的了解和以動態作減壓的練習者。\n\n適合對象： 初學者或擁有1 年以下瑜伽經驗的練習者\n",
+      "duration": "60 min",
+      "instructor": "Kay Ku ",
+      "intensity": "★☆☆☆☆",
+      "publishedAt": "2026-01-20T10:19:44.687Z",
+      "slug": "ce-shi-shi-fan-2",
+      "status": "published",
+      "time": "逢星期五 7:30-8:30 pm ",
+      "title": "Vinyasa Yoga 流瑜伽 "
     }
   ]
 }
