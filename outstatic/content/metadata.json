@@ -1,6 +1,6 @@
 {
-  "commit": "c1c07145f15347978dc2d999b093b4e6d2d70efe",
-  "generated": "2026-12-21T10:15:48.410Z",
+  "commit": "c809311f617cdae6b81abbba27f4dec41a787d1a",
+  "generated": "2026-12-21T10:17:03.225Z",
   "metadata": [
     {
       "__outstatic": {
@@ -439,9 +439,9 @@
     },
     {
       "__outstatic": {
-        "commit": "c1c07145f15347978dc2d999b093b4e6d2d70efe",
-        "hash": "2585446181",
-        "path": "outstatic/content/classes/yoga.mdx"
+        "commit": "c809311f617cdae6b81abbba27f4dec41a787d1a",
+        "hash": "1866186652",
+        "path": "outstatic/content/classes/https-www.kalkiwellness.com-classes.mdx"
       },
       "author": {
         "name": "Bella ",
@@ -454,7 +454,7 @@
       "instructor": "Kay Ku ",
       "intensity": "★☆☆☆☆",
       "publishedAt": "2026-01-20T10:19:44.687Z",
-      "slug": "yoga",
+      "slug": "https-www.kalkiwellness.com-classes",
       "status": "published",
       "time": "逢星期五 7:30-8:30 pm ",
       "title": "Vinyasa Yoga 流瑜伽 "
