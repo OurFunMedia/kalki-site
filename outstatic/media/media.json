@@ -1,6 +1,6 @@
 {
-  "commit": "e6deeec037f2f83616e9d36d5eb8925f8305b9e2",
-  "generated": "2026-12-16T10:49:33.879Z",
+  "commit": "5797c4b6b0eb3579233421c53dd55c45853078c1",
+  "generated": "2026-12-21T09:49:06.771Z",
   "media": [
     {
       "__outstatic": {
@@ -11,6 +11,17 @@
       "alt": "",
       "filename": "20240815_lululemon_ambassador2024jpeg-M4Mz.jpeg",
       "publishedAt": "2026-12-16T10:49:13.305Z",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "5797c4b6b0eb3579233421c53dd55c45853078c1",
+        "hash": "265298433",
+        "path": "public/images/products/dscf8119-QwMD.jpg"
+      },
+      "alt": "",
+      "filename": "dscf8119-QwMD.jpg",
+      "publishedAt": "2026-12-21T09:49:06.767Z",
       "type": "image"
     },
     {
