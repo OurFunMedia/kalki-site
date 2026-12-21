@@ -40,5 +40,11 @@
     "slug": "blog",
     "path": "outstatic/content/blog",
     "children": []
+  },
+  {
+    "title": "Team",
+    "slug": "team",
+    "path": "outstatic/content/team",
+    "children": []
   }
 ]

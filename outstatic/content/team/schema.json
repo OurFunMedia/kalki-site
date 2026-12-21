@@ -1,0 +1,39 @@
+{
+    "title": "Team",
+    "slug": "team",
+    "type": "object",
+    "properties": {
+        "title": {
+            "title": "Name （姓名）",
+            "fieldType": "String",
+            "required": true
+        },
+        "category": {
+            "title": "Category （分類：創辦人／導師）",
+            "fieldType": "String",
+            "required": true
+        },
+        "role": {
+            "title": "Role （職銜）",
+            "fieldType": "String"
+        },
+        "bio": {
+            "title": "Bio （簡介）",
+            "fieldType": "Text"
+        },
+        "qualifications": {
+            "title": "Qualifications （資歷，一行一項）",
+            "fieldType": "Text"
+        },
+        "photo": {
+            "required": false,
+            "fieldType": "Image",
+            "dataType": "image",
+            "title": "Photo （相片）"
+        },
+        "displayOrder": {
+            "title": "Display Order （顯示次序，數字越小越前）",
+            "fieldType": "Number"
+        }
+    }
+}
