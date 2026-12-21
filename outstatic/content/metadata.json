@@ -1,6 +1,6 @@
 {
-  "commit": "0d310e27407fa731919c0364f70b931bcd3c682f",
-  "generated": "2026-12-21T04:06:13.620Z",
+  "commit": "8b2dce0b811d30d63a25838416e45f524743b5c9",
+  "generated": "2026-12-21T09:53:44.667Z",
   "metadata": [
     {
       "__outstatic": {
@@ -381,26 +381,6 @@
     },
     {
       "__outstatic": {
-        "commit": "103572a3368927775b3cffaed9639618aa733561",
-        "hash": "2156103890",
-        "path": "outstatic/content/classes/ce-shi-shi-fan-2.mdx"
-      },
-      "author": {
-        "name": "Bella ",
-        "picture": "https://avatars.githubusercontent.com/u/289161950?v=4"
-      },
-      "collection": "classes",
-      "coverImage": "",
-      "description": "Test 2 @20260120_1730",
-      "instructor": "Kay Ku ",
-      "intensity": "★★",
-      "publishedAt": "2026-01-20T10:19:44.687Z",
-      "slug": "ce-shi-shi-fan-2",
-      "status": "draft",
-      "title": "Vinyasa Yoga 流瑜伽 "
-    },
-    {
-      "__outstatic": {
         "commit": "253bdac0be7733d920cbd2e478ed23aa8d56abf3",
         "hash": "2499766750",
         "path": "outstatic/content/workshops/demo-gong-zuo-fang.mdx"
@@ -456,6 +436,28 @@
       "slug": "photo-and-table-demo",
       "status": "published",
       "title": "示範文章：相片與表格"
+    },
+    {
+      "__outstatic": {
+        "commit": "8b2dce0b811d30d63a25838416e45f524743b5c9",
+        "hash": "3396870642",
+        "path": "outstatic/content/classes/ce-shi-shi-fan-2.mdx"
+      },
+      "author": {
+        "name": "Bella ",
+        "picture": "https://avatars.githubusercontent.com/u/289161950?v=4"
+      },
+      "collection": "classes",
+      "coverImage": "/images/products/dscf8119-QwMD.jpg",
+      "description": "Vinyasa Yoga 流瑜伽 ",
+      "duration": "60 min",
+      "instructor": "Kay Ku ",
+      "intensity": "★☆☆☆☆",
+      "publishedAt": "2026-01-20T10:19:44.687Z",
+      "slug": "ce-shi-shi-fan-2",
+      "status": "draft",
+      "time": "逢星期五 7-8:00 pm ",
+      "title": "Vinyasa Yoga 流瑜伽 "
     }
   ]
 }
