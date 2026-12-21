@@ -1,6 +1,6 @@
 {
-  "commit": "d43acdf2272494c625a7247197f35d5884185e6d",
-  "generated": "2026-12-21T11:00:11.253Z",
+  "commit": "6088472ccdf55655df9154a2d3ab4e1e01505a83",
+  "generated": "2026-12-21T11:02:01.319Z",
   "metadata": [
     {
       "__outstatic": {
@@ -398,28 +398,6 @@
     },
     {
       "__outstatic": {
-        "commit": "38e96081206332830abe10e40648eaaa4aaba55e",
-        "hash": "3020124083",
-        "path": "outstatic/content/classes/vinyasa-yoga.mdx"
-      },
-      "author": {
-        "name": "Bella ",
-        "picture": "https://avatars.githubusercontent.com/u/289161950?v=4"
-      },
-      "collection": "classes",
-      "coverImage": "/images/products/20240815_lululemon_ambassador2024jpeg-M4Mz.jpeg",
-      "description": "課程簡介以經典「拜日式」為練習基礎，透過呼吸與動作的連貫流動，帶領身體進入深層伸展與力量訓練。\n\n課堂特色\n- 動感流暢：具節奏及連貫性，帶動全身肌群和內核心參與\n- 排汗鍛鍊：有一定的運動強度，享受暢快流汗的快感\n-穩固練習 ：適合尋求基礎體式和瑜伽練習進步的練習者\n\n適合對象\n初學者或擁有 3 年以下瑜伽經驗的練習者文字",
-      "duration": "60 min",
-      "instructor": "Bella Wong ",
-      "intensity": "★★☆☆☆",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "slug": "vinyasa-yoga",
-      "status": "published",
-      "time": "逢星期一 11:30-12:30 pm",
-      "title": "Vinyasa Yoga 流瑜伽"
-    },
-    {
-      "__outstatic": {
         "commit": "d43acdf2272494c625a7247197f35d5884185e6d",
         "hash": "1087467584",
         "path": "outstatic/content/classes/https-www.kalkiwellness.com-classes.mdx"
@@ -439,6 +417,28 @@
       "status": "published",
       "time": "逢星期五 7:30-8:30 pm ",
       "title": "Vinyasa Yoga 流瑜伽 "
+    },
+    {
+      "__outstatic": {
+        "commit": "6088472ccdf55655df9154a2d3ab4e1e01505a83",
+        "hash": "353042497",
+        "path": "outstatic/content/classes/vinyasa-yoga.mdx"
+      },
+      "author": {
+        "name": "Bella ",
+        "picture": "https://avatars.githubusercontent.com/u/289161950?v=4"
+      },
+      "collection": "classes",
+      "coverImage": "/images/products/20240815_lululemon_ambassador2024jpeg-M4Mz.jpeg",
+      "description": "課程簡介以經典「拜日式」為練習基礎，透過呼吸與動作的連貫流動，帶領身體進入深層伸展與力量訓練。\n\n課堂特色\n- 動感流暢：具節奏及連貫性，帶動全身肌群和內核心參與\n- 排汗鍛鍊：有一定的運動強度，享受暢快流汗的快感\n-穩固練習 ：適合尋求基礎體式和瑜伽練習進步的練習者\n\n適合對象\n初學者或擁有 3 年以下瑜伽經驗者",
+      "duration": "60 min",
+      "instructor": "Bella Wong ",
+      "intensity": "★★☆☆☆",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "slug": "vinyasa-yoga",
+      "status": "published",
+      "time": "逢星期一 11:30-12:30 pm",
+      "title": "Vinyasa Yoga 流瑜伽"
     }
   ]
 }
