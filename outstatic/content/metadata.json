@@ -1,6 +1,6 @@
 {
-  "commit": "f9859910944bc810e7b3741d14d7522b9b69ef75",
-  "generated": "2026-12-21T10:03:36.613Z",
+  "commit": "3928dc1269dd5a8ec9346c015459a38021f7e211",
+  "generated": "2026-12-21T10:03:54.263Z",
   "metadata": [
     {
       "__outstatic": {
@@ -439,8 +439,8 @@
     },
     {
       "__outstatic": {
-        "commit": "f9859910944bc810e7b3741d14d7522b9b69ef75",
-        "hash": "2271433807",
+        "commit": "3928dc1269dd5a8ec9346c015459a38021f7e211",
+        "hash": "1002591044",
         "path": "outstatic/content/classes/vinyasa-yoga.mdx"
       },
       "author": {
@@ -456,7 +456,7 @@
       "publishedAt": "2026-12-15T16:00:00.000Z",
       "slug": "vinyasa-yoga",
       "status": "published",
-      "time": "逢星期一 11:30–12:30 ",
+      "time": "逢星期一 11:30–12:30 p.m",
       "title": "Vinyasa Yoga 流瑜伽"
     }
   ]
