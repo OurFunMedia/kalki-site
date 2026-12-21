@@ -54,10 +54,27 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     }
 }
 
+async function getSuggestedPosts(current: BlogPost) {
+    const db = await load()
+    const posts = await db
+        .find({ collection: 'blog', status: 'published' })
+        .project(['title', 'description', 'coverImage', 'category', 'publishedAt', 'slug'])
+        .sort({ publishedAt: -1 })
+        .toArray() as unknown as BlogPost[]
+
+    const others = posts.filter((p) => p.slug !== current.slug)
+    const sameCategory = current.category
+        ? others.filter((p) => p.category === current.category)
+        : []
+    const rest = others.filter((p) => !sameCategory.includes(p))
+    return [...sameCategory, ...rest].slice(0, 3)
+}
+
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
     const { slug } = await params
     const post = await getPost(slug)
     if (!post) notFound()
+    const suggested = await getSuggestedPosts(post)
 
     return (
         <div className="min-h-screen pt-24 px-6 md:px-12 bg-cream text-charcoal">
@@ -126,6 +143,41 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     </a>
                 </div>
             </article>
+
+            {suggested.length > 0 && (
+                <section className="max-w-6xl mx-auto pb-16">
+                    <h2 className="text-2xl md:text-3xl font-serif text-primary text-center mb-8">建議閱讀 <span className="block text-sm font-sans text-stone-400 mt-2 tracking-widest uppercase">Suggested Reading</span></h2>
+                    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                        {suggested.map((item) => (
+                            <Link key={item.slug} href={`/blog/${item.slug}`} className="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-stone-100 overflow-hidden flex flex-col">
+                                <div className="h-44 bg-stone-200 overflow-hidden relative">
+                                    {item.coverImage ? (
+                                        // eslint-disable-next-line @next/next/no-img-element
+                                        <img src={item.coverImage} alt={item.title} className="w-full h-full object-cover" />
+                                    ) : (
+                                        <div className="absolute inset-0 bg-stone-100 flex items-center justify-center text-stone-300">
+                                            <span className="font-serif text-xl">Kalki Wellness</span>
+                                        </div>
+                                    )}
+                                </div>
+                                <div className="p-6 flex flex-col flex-grow">
+                                    <div className="flex flex-wrap items-center gap-3 text-xs text-stone-400 mb-3">
+                                        {item.publishedAt && <span>{formatDate(item.publishedAt)}</span>}
+                                        {item.category && (
+                                            <span className="inline-block px-3 py-1 bg-primary/10 text-primary font-bold tracking-wider rounded-full">{item.category}</span>
+                                        )}
+                                    </div>
+                                    <h3 className="text-lg font-serif text-charcoal mb-3">{item.title}</h3>
+                                    {item.description && (
+                                        <p className="text-stone-600 leading-relaxed text-sm whitespace-pre-line">{item.description}</p>
+                                    )}
+                                    <span className="mt-auto pt-6 text-primary text-sm font-bold tracking-widest">閱讀更多 →</span>
+                                </div>
+                            </Link>
+                        ))}
+                    </div>
+                </section>
+            )}
             <div className="-mx-6 md:-mx-12"><Footer /></div>
         </div>
     )
