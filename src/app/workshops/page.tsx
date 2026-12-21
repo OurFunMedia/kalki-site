@@ -9,6 +9,7 @@ type Workshop = {
     location: string
     price: string
     registrationLink: string
+    coverImage?: string
     description: string
     slug: string
 }
@@ -17,7 +18,7 @@ async function getWorkshops() {
     const db = await load()
     const workshops = await db
         .find({ collection: 'workshops', status: 'published' })
-        .project(['title', 'date', 'location', 'price', 'registrationLink', 'description', 'slug'])
+        .project(['title', 'date', 'location', 'price', 'registrationLink', 'description', 'coverImage', 'slug'])
         .sort({ publishedAt: -1 })
         .toArray()
     
@@ -42,8 +43,15 @@ export default async function WorkshopsPage() {
                     )}
 
                     {workshops.map(workshop => (
-                        <div key={workshop.slug} className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-stone-100 flex flex-col md:flex-row gap-6 justify-between items-start">
-                            <div className="space-y-4 max-w-2xl">
+                        <div key={workshop.slug} className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-stone-100 flex flex-col md:flex-row gap-6 items-start">
+                            <div className="aspect-square w-full md:w-56 shrink-0 bg-stone-200 rounded-xl overflow-hidden relative">
+                                {workshop.coverImage ? (
+                                    <img src={workshop.coverImage} alt={workshop.title} className="w-full h-full object-cover" />
+                                ) : (
+                                    <div className="absolute inset-0 bg-stone-100 flex items-center justify-center text-stone-300">Image</div>
+                                )}
+                            </div>
+                            <div className="space-y-4 flex-1">
                                 <span className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-bold tracking-wider rounded-full uppercase">Workshop</span>
                                 <h3 className="text-2xl font-serif text-charcoal">{workshop.title}</h3>
                                 <div className="flex flex-wrap gap-4 text-sm text-stone-500 font-medium font-sans">

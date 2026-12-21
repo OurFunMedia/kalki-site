@@ -27,6 +27,12 @@
         "description": {
             "title": "Short Description",
             "fieldType": "Text"
+        },
+        "coverImage": {
+            "required": false,
+            "fieldType": "Image",
+            "dataType": "image",
+            "title": "Cover Image"
         }
     }
 }

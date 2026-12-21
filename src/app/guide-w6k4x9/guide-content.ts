@@ -306,6 +306,7 @@ const guideBody = `
           <li><strong>Price</strong>：費用，例如「HK$ 880」。</li>
           <li><strong>Registration Link</strong>：報名表單網址（會出現在「立即報名」按鈕）。</li>
           <li><strong>Short Description</strong>：工作坊簡介。</li>
+          <li><strong>Cover Image（選填）</strong>：工作坊代表圖，會以正方形顯示在卡片左邊（建議正方形圖片，例如 1080×1080；未上傳時顯示佔位圖）。</li>
         </ul>
       </li>
       <li><span class="stepnum">4</span>點擊 <strong>Publish</strong>（發布）按鈕。</li>
@@ -337,6 +338,7 @@ const guideBody = `
       <tr><td>Price</td><td>💲 費用</td><td>選填</td><td>HK$ 880</td></tr>
       <tr><td>Registration Link</td><td>「立即報名」按鈕連結</td><td>選填</td><td>https://forms.google.com/…</td></tr>
       <tr><td>Short Description</td><td>工作坊簡介</td><td>選填</td><td>深入探索七大脈輪…</td></tr>
+      <tr><td>Cover Image</td><td>卡片左邊正方形封面圖（建議 1080×1080，未上傳時顯示佔位圖）</td><td>選填</td><td>工作坊代表圖</td></tr>
     </table>
     <div class="box tip"><strong>小提醒：</strong>若未填寫 Registration Link，則該工作坊不會顯示報名按鈕。</div>
   </div>
