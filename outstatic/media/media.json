@@ -1,18 +1,7 @@
 {
-  "commit": "5797c4b6b0eb3579233421c53dd55c45853078c1",
-  "generated": "2026-12-21T09:49:06.771Z",
+  "commit": "c83144be6f213e4f444bac915508e9bdc2f61927",
+  "generated": "2026-12-21T09:49:13.619Z",
   "media": [
-    {
-      "__outstatic": {
-        "commit": "afaae49db90968061907fb51a75ba18df703f27c",
-        "hash": "2839949361",
-        "path": "public/images/products/20240815_lululemon_ambassador2024jpeg-M4Mz.jpeg"
-      },
-      "alt": "",
-      "filename": "20240815_lululemon_ambassador2024jpeg-M4Mz.jpeg",
-      "publishedAt": "2026-12-16T10:49:13.305Z",
-      "type": "image"
-    },
     {
       "__outstatic": {
         "commit": "5797c4b6b0eb3579233421c53dd55c45853078c1",
