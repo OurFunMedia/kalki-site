@@ -45,6 +45,7 @@ export default function Navbar({ transparent = false }: { transparent?: boolean 
         { href: '/workshops', label: '培訓及工作坊' },
         { href: '/shop', label: '商店' },
         { href: '/ourteam', label: '導師' },
+        { href: '/blog', label: 'Blog' },
         { href: '/about', label: '關於我們' },
         { href: '/inquiry', label: '查詢及報價' },
     ]

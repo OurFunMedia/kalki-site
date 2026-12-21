@@ -125,7 +125,7 @@ const guideBody = `
   <div class="cover">
     <div class="brand">KALKI WELLNESS</div>
     <h1>網站內容管理操作指南</h1>
-    <div class="sub">課堂頁（Classes）・ 培訓及工作坊頁（Workshops）・ 商品頁（Products）</div>
+    <div class="sub">課堂頁（Classes）・ 培訓及工作坊頁（Workshops）・ 商品頁（Products）・ Blog</div>
     <div class="sub" style="margin-top:-16px;">新增・修改・刪除・發布</div>
     <div class="meta">適用版本：Outstatic CMS 2.x ／ Next.js 16<br>最後更新：2026 年 12 月</div>
   </div>
@@ -161,6 +161,13 @@ const guideBody = `
           <li>多張圖片與影片操作</li>
         </ol>
       </li>
+      <li>Blog 文章（/blog）內容管理
+        <ol class="l2">
+          <li>新增一篇文章</li>
+          <li>修改／刪除文章</li>
+          <li>文章欄位說明</li>
+        </ol>
+      </li>
       <li>發布流程與網站更新</li>
       <li>備用資料（Fallback）機制說明</li>
       <li>常見問題</li>
@@ -173,7 +180,7 @@ const guideBody = `
 
   <div class="section">
     <h2>1. 認識您的網站後台</h2>
-    <p>Kalki Wellness 網站使用 <strong>Outstatic CMS</strong>（內容管理系統）管理課程、工作坊與商品。本指南只涵蓋您可以自行更新的三個範疇：<strong>課程（Classes）、工作坊（Workshops）與商品（Products）</strong>。所有內容以 Markdown 檔案的形式存放在 GitHub 儲存庫中，後台提供一個圖形化介面讓您輕鬆新增、修改與刪除內容。</p>
+    <p>Kalki Wellness 網站使用 <strong>Outstatic CMS</strong>（內容管理系統）管理課程、工作坊、商品與 Blog 文章。本指南只涵蓋您可以自行更新的四個範疇：<strong>課程（Classes）、工作坊（Workshops）、商品（Products）與 Blog 文章（Blog）</strong>。所有內容以 Markdown 檔案的形式存放在 GitHub 儲存庫中，後台提供一個圖形化介面讓您輕鬆新增、修改與刪除內容。</p>
 
     <h3>1.1 後台網址</h3>
     <p>後台網址：<code>https://kalki-site.vercel.app/outstatic</code>，以您的 GitHub 帳號登入（見第 2、3 章）。</p>
@@ -185,6 +192,8 @@ const guideBody = `
       <tr><td>培訓及工作坊頁</td><td><code>/workshops</code></td><td><strong>Workshops</strong></td><td><code>outstatic/content/workshops/</code></td></tr>
       <tr><td>商品列表頁</td><td><code>/shop/energy-products</code></td><td><strong>Products</strong></td><td><code>outstatic/content/products/</code></td></tr>
       <tr><td>商品詳情頁</td><td><code>/shop/product/&lt;商品網址&gt;</code></td><td><strong>Products</strong></td><td><code>outstatic/content/products/</code></td></tr>
+      <tr><td>Blog 列表頁</td><td><code>/blog</code></td><td><strong>Blog</strong></td><td><code>outstatic/content/blog/</code></td></tr>
+      <tr><td>Blog 文章頁</td><td><code>/blog/&lt;文章網址&gt;</code></td><td><strong>Blog</strong></td><td><code>outstatic/content/blog/</code></td></tr>
     </table>
 
     <div class="box warn"><strong>請勿修改其他集合：</strong>後台左側還會看到 Events、NGO Projects、Shop Banners、Notices 等集合，這些不屬於自行更新範疇（部分修改後不會在網站顯示，或會影響其他頁面）。如需更改這些內容，請聯絡開發人員代為處理。</div>
@@ -424,24 +433,55 @@ const guideBody = `
   </div>
 
   <div class="section">
-    <h2>7. 發布流程與網站更新</h2>
-    <h3>7.1 內容發布到上線的完整流程</h3>
+    <h2>7. Blog 文章（/blog）內容管理</h2>
+    <p>Blog 列表頁展示所有已發布文章的封面圖、標題、日期、分類與簡介，點擊卡片進入文章頁閱讀全文。文章依發布時間由新到舊排列；未有已發布文章時，列表頁會顯示「目前尚未有文章」的空狀態訊息，屬正常現象。</p>
+
+    <h3>7.1 新增一篇文章</h3>
+    <ol>
+      <li>在後台左側選擇 <strong>Blog</strong> 集合，點擊新增。</li>
+      <li>填寫 <strong>Title</strong>（文章標題），並在 Title 下方沒有標籤的正文編輯區撰寫文章內容。</li>
+      <li>填寫 <strong>Description（簡介）</strong>：顯示在列表卡片上，建議一至兩句。</li>
+      <li>上傳 <strong>Cover Image</strong>（封面圖）：顯示在列表卡片及文章頁頂部，建議橫向圖片（例如 1200×800）。</li>
+      <li>填寫 <strong>Category（分類）</strong>與 <strong>Author（作者）</strong>（選填）。</li>
+      <li>點擊 <strong>Publish</strong> 發布，約 1–3 分鐘後文章即出現在網站 Blog 頁。</li>
+    </ol>
+    <div class="box tip"><strong>小提醒：</strong>後台已預置一篇「歡迎來到 Kalki Wellness Blog（範例草稿）」，不會在網站顯示，可照著它的格式撰寫，或直接修改它再發布。正文段與段之間空一行即分段；編輯器工具列可加標題、粗體、清單、連結與圖片。</div>
+
+    <h3>7.2 修改／刪除文章</h3>
+    <p>在 Blog 集合點擊文章即可修改，改好後再次 Publish。刪除前建議先改為草稿（draft）確認網站不再顯示，再決定是否刪除；已刪除的文章無法從後台復原。</p>
+
+    <h3>7.3 文章欄位說明</h3>
+    <table>
+      <tr><th>欄位</th><th>說明</th><th>必填</th><th>顯示位置</th></tr>
+      <tr><td>Title</td><td>文章標題</td><td>是</td><td>列表卡片、文章頁標題</td></tr>
+      <tr><td>正文編輯器</td><td>文章內容（位於 Title 下方，沒有標籤）</td><td>建議填寫</td><td>文章頁全文</td></tr>
+      <tr><td>Description（簡介）</td><td>一至兩句摘要</td><td>建議填寫</td><td>列表卡片、分享預覽</td></tr>
+      <tr><td>Cover Image</td><td>封面圖（橫向為佳）</td><td>選填</td><td>列表卡片、文章頁頂部</td></tr>
+      <tr><td>Category（分類）</td><td>例如「瑜伽知識」、「頌缽療癒」；沿用相同名稱</td><td>選填</td><td>列表卡片、文章頁標題下方</td></tr>
+      <tr><td>Author（作者）</td><td>作者名稱</td><td>選填</td><td>文章頁標題下方</td></tr>
+    </table>
+    <div class="box warn"><strong>注意：</strong>只有已發布（published）的文章會在網站顯示，草稿文章的網址會顯示找不到頁面（404），屬正常現象。</div>
+  </div>
+
+  <div class="section">
+    <h2>8. 發布流程與網站更新</h2>
+    <h3>8.1 內容發布到上線的完整流程</h3>
     <ol>
       <li><span class="stepnum">1</span>在後台新增或修改內容。</li>
       <li><span class="stepnum">2</span>點擊 <strong>Publish</strong> —— 內容會以 Markdown 檔案寫入 <code>outstatic/content/</code> 並自動 Commit 到 GitHub。</li>
       <li><span class="stepnum">3</span>部署平台（如 Vercel）偵測到新的 Commit，自動重新建置。</li>
       <li><span class="stepnum">4</span>建置完成（約 1–3 分鐘）後，網站即顯示最新內容。</li>
     </ol>
-    <div class="box tip"><strong>發布後檢查清單：</strong>① 等待約 1–3 分鐘；② 開啟對應頁面（/classes、/workshops 或 /shop）重新整理，確認內容正確顯示；③ 如有錯誤，回到後台修正後再次 Publish；④ 超過 5 分鐘仍未更新，請聯絡開發人員。</div>
+    <div class="box tip"><strong>發布後檢查清單：</strong>① 等待約 1–3 分鐘；② 開啟對應頁面（/classes、/workshops、/shop 或 /blog）重新整理，確認內容正確顯示；③ 如有錯誤，回到後台修正後再次 Publish；④ 超過 5 分鐘仍未更新，請聯絡開發人員。</div>
 
-    <h3>7.2 只有「已發布」的內容會顯示</h3>
-    <p>課程、工作坊與商品頁面都只會讀取 <code>status: published</code> 的內容。草稿（draft）狀態的內容只會出現在後台，不會顯示於網站。</p>
+    <h3>8.2 只有「已發布」的內容會顯示</h3>
+    <p>課程、工作坊、商品與 Blog 頁面都只會讀取 <code>status: published</code> 的內容。草稿（draft）狀態的內容只會出現在後台，不會顯示於網站。</p>
 
-    <h3>7.3 排序規則</h3>
-    <p>課程、工作坊與商品依「發布時間（publishedAt）」由新到舊排列。最新的會顯示在最上方。</p>
+    <h3>8.3 排序規則</h3>
+    <p>課程、工作坊、商品與 Blog 文章依「發布時間（publishedAt）」由新到舊排列。最新的會顯示在最上方。</p>
     <div class="box info"><strong>如何調整顯示順序？</strong><br>在後台編輯內容，修改其發布時間欄位（publishedAt），較新的時間會排在前面。此欄位若後台未直接顯示，可請開發人員協助調整，或改以編輯內容後重新發布處理。</div>
 
-    <h3>7.4 上傳圖片</h3>
+    <h3>8.4 上傳圖片</h3>
     <ul>
       <li>在編輯畫面的 <strong>Cover Image</strong> 欄位可上傳圖片，Outstatic 會將圖片存入 <code>public/images/</code>。</li>
       <li>課程的封面圖會顯示在課程卡片上方；未上傳封面圖的課程會顯示佔位圖（Image 區塊）。</li>
@@ -450,21 +490,21 @@ const guideBody = `
   </div>
 
   <div class="section">
-    <h2>8. 備用資料（Fallback）機制說明</h2>
+    <h2>9. 備用資料（Fallback）機制說明</h2>
     <p>為避免 CMS 尚未設定或沒有內容時網站一片空白，程式內建了備用資料機制。了解它可避免誤會。</p>
 
-    <h3>8.1 課堂頁（Classes）</h3>
+    <h3>9.1 課堂頁（Classes）</h3>
     <ul>
       <li>當 <strong>Classes 集合中沒有任何已發布的內容</strong>時，頁面會顯示程式內建的 3 筆示範課程（Hatha Flow、Vinyasa、Yin Yoga）。</li>
       <li>只要您在後台發布 <strong>至少一筆</strong>課程，頁面就會改為顯示 CMS 中的真實內容（示範課程不再出現）。</li>
     </ul>
 
-    <h3>8.2 培訓及工作坊頁（Workshops）</h3>
+    <h3>9.2 培訓及工作坊頁（Workshops）</h3>
     <ul>
       <li>培訓及工作坊頁<strong>沒有</strong>內建的備用資料。當 Workshops 集合中沒有任何已發布的內容時，頁面會顯示「目前沒有即將舉辦的工作坊」空狀態訊息。</li>
     </ul>
 
-    <h3>8.3 商品頁（Products）</h3>
+    <h3>9.3 商品頁（Products）</h3>
     <ul>
       <li>商品列表頁（<code>/shop/energy-products</code>）<strong>沒有</strong>內建的備用資料。當 Products 集合中沒有任何已發布的內容時，頁面會顯示「找不到相關商品」空狀態訊息，屬正常現象。</li>
       <li>商店主頁（<code>/shop</code>）的宣傳橫幅若無已發布的「商店橫幅（Shop Banners）」內容，會顯示程式內建的示範橫幅。</li>
@@ -473,12 +513,12 @@ const guideBody = `
   </div>
 
   <div class="section">
-    <h2>9. 常見問題</h2>
+    <h2>10. 常見問題</h2>
     <h3>Q1. 我發布了內容，但網站沒有更新？</h3>
     <p>請確認：① 內容狀態為「已發布（published）」；② 部署平台已成功完成建置（約需 1–3 分鐘）；③ 若部署失敗，GitHub 儲存庫或部署平台的記錄中會有錯誤訊息，可請開發人員查看。</p>
 
     <h3>Q2. 為什麼網站顯示的內容和我後台看到的不同？</h3>
-    <p>最可能的原因：網站顯示的是「備用資料」（第 8 章）。當後台 Classes 集合沒有已發布內容時，網站會顯示內建的示範課程（Hatha Flow、Vinyasa、Yin Yoga）。請在後台發布一筆真實課程。培訓及工作坊頁與商品列表頁則無此機制，沒有已發布內容時會顯示空狀態訊息。</p>
+    <p>最可能的原因：網站顯示的是「備用資料」（第 9 章）。當後台 Classes 集合沒有已發布內容時，網站會顯示內建的示範課程（Hatha Flow、Vinyasa、Yin Yoga）。請在後台發布一筆真實課程。培訓及工作坊頁與商品列表頁則無此機制，沒有已發布內容時會顯示空狀態訊息。</p>
 
     <h3>Q3. 刪除了內容，可以復原嗎？</h3>
     <p>後台刪除會直接移除 GitHub 中的檔案，無法在後台復原。但由於內容都儲存在 GitHub，開發人員可以從提交歷史（git history）找回被刪除的檔案。</p>

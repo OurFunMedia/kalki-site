@@ -417,6 +417,25 @@
       "slug": "demo-gong-zuo-fang",
       "status": "published",
       "title": "Demo 工作坊"
+    },
+    {
+      "__outstatic": {
+        "commit": "new_commit_hash",
+        "hash": "new_file_hash",
+        "path": "outstatic/content/blog/welcome-to-our-blog.mdx"
+      },
+      "author": {
+        "name": "Kalki Wellness",
+        "picture": "https://avatars.githubusercontent.com/u/1?v=4"
+      },
+      "authorName": "Kalki Wellness",
+      "category": "範例",
+      "collection": "blog",
+      "description": "這是一篇範例草稿，不會在網站顯示。請在後台複製或修改這篇文章，寫好後改為已發布（Publish）即可上線。",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "slug": "welcome-to-our-blog",
+      "status": "draft",
+      "title": "歡迎來到 Kalki Wellness Blog（範例草稿）"
     }
   ]
 }

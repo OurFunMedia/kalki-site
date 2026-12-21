@@ -1,0 +1,30 @@
+{
+    "title": "Blog",
+    "slug": "blog",
+    "type": "object",
+    "properties": {
+        "title": {
+            "title": "Title",
+            "fieldType": "String",
+            "required": true
+        },
+        "description": {
+            "title": "Description （簡介）",
+            "fieldType": "Text"
+        },
+        "coverImage": {
+            "required": false,
+            "fieldType": "Image",
+            "dataType": "image",
+            "title": "Cover Image"
+        },
+        "category": {
+            "title": "Category （分類）",
+            "fieldType": "String"
+        },
+        "authorName": {
+            "title": "Author （作者）",
+            "fieldType": "String"
+        }
+    }
+}
