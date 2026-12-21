@@ -112,6 +112,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     <ReactMarkdown
                         remarkPlugins={[remarkGfm]}
                         components={{
+                            h1: ({ children }) => <h1 className="text-3xl font-serif text-charcoal mt-10 mb-4">{children}</h1>,
+                            hr: () => <hr className="my-10 border-stone-200" />,
                             h2: ({ children }) => <h2 className="text-2xl font-serif text-charcoal mt-10 mb-4">{children}</h2>,
                             h3: ({ children }) => <h3 className="text-xl font-serif text-charcoal mt-8 mb-3">{children}</h3>,
                             p: ({ children }) => <p className="mb-5">{children}</p>,

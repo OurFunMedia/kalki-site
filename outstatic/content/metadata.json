@@ -431,11 +431,11 @@
       "authorName": "Kalki Wellness",
       "category": "範例",
       "collection": "blog",
-      "description": "這是一篇範例草稿，不會在網站顯示。請在後台複製或修改這篇文章，寫好後改為已發布（Publish）即可上線。",
+      "description": "歡迎來到 Kalki Wellness Blog，我們會在這裡分享瑜伽、頌缽療癒與身心健康資訊。",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "slug": "welcome-to-our-blog",
       "status": "published",
-      "title": "歡迎來到 Kalki Wellness Blog（範例草稿）"
+      "title": "歡迎來到 Kalki Wellness Blog"
     },
     {
       "__outstatic": {
