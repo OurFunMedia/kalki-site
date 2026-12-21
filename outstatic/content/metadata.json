@@ -200,27 +200,6 @@
     },
     {
       "__outstatic": {
-        "commit": "d86af929305ea77f48e117c921a165160e337523",
-        "hash": "1915801224",
-        "path": "outstatic/content/events/summer-retreat.md"
-      },
-      "author": {
-        "name": "Kalki Yoga",
-        "picture": "https://avatars.githubusercontent.com/u/1?v=4"
-      },
-      "category": "Retreat",
-      "collection": "events",
-      "coverImage": "",
-      "date": "2024-07-12 ~ 2024-07-14",
-      "description": "遠離城市的喧囂，來到大嶼山的山林之間。三天兩夜的靜修，包含每日瑜伽、素食料理與正念步行。",
-      "location": "Lantau Island",
-      "publishedAt": "2024-02-01T10:00:00.000Z",
-      "slug": "summer-retreat",
-      "status": "draft",
-      "title": "夏季身心靜修營 Summer Retreat (測試)"
-    },
-    {
-      "__outstatic": {
         "commit": "c8e83a1c4e9ec2758b69f3938f8b5c4680e512b1",
         "hash": "2073563189",
         "path": "outstatic/content/products/white-crystal-4.md"
@@ -418,27 +397,6 @@
       "status": "published",
       "time": "逢星期一 11:30-12:30 pm",
       "title": "Vinyasa Yoga 流瑜伽"
-    },
-    {
-      "__outstatic": {
-        "commit": "9d5314f6972d7e147e4202967481907053366f24",
-        "hash": "1028667708",
-        "path": "outstatic/content/events/charity-yoga.md"
-      },
-      "author": {
-        "name": "Kalki Yoga",
-        "picture": "https://avatars.githubusercontent.com/u/1?v=4"
-      },
-      "category": "Charity",
-      "collection": "events",
-      "coverImage": "",
-      "date": "2024-04-20",
-      "description": "我們會將當日所有課程收益捐贈給流浪動物之家。",
-      "location": "Kalki Studio",
-      "publishedAt": "2024-02-05T10:00:00.000Z",
-      "slug": "charity-yoga",
-      "status": "published",
-      "title": "慈善瑜伽日 Charity Yoga Day (測試)"
     }
   ]
 }

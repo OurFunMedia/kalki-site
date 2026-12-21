@@ -12,12 +12,6 @@
     "children": []
   },
   {
-    "title": "Events",
-    "slug": "events",
-    "path": "outstatic/content/events",
-    "children": []
-  },
-  {
     "title": "Products",
     "slug": "products",
     "path": "outstatic/content/products",
