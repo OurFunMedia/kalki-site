@@ -436,6 +436,26 @@
       "slug": "welcome-to-our-blog",
       "status": "published",
       "title": "歡迎來到 Kalki Wellness Blog（範例草稿）"
+    },
+    {
+      "__outstatic": {
+        "commit": "new_commit_hash",
+        "hash": "new_file_hash",
+        "path": "outstatic/content/blog/photo-and-table-demo.mdx"
+      },
+      "author": {
+        "name": "Kalki Wellness",
+        "picture": "https://avatars.githubusercontent.com/u/1?v=4"
+      },
+      "authorName": "Kalki Wellness",
+      "category": "範例",
+      "collection": "blog",
+      "coverImage": "/images/index/index_pic01.jpg",
+      "description": "示範 Blog 文章如何加入相片與表格：封面圖、正文相片，以及網站風格的表格樣式。",
+      "publishedAt": "2026-12-21T04:30:00.000Z",
+      "slug": "photo-and-table-demo",
+      "status": "published",
+      "title": "示範文章：相片與表格"
     }
   ]
 }
