@@ -460,6 +460,16 @@ const guideBody = `
       <tr><td>Category（分類）</td><td>例如「瑜伽知識」、「頌缽療癒」；沿用相同名稱</td><td>選填</td><td>列表卡片、文章頁標題下方</td></tr>
       <tr><td>Author（作者）</td><td>作者名稱</td><td>選填</td><td>文章頁標題下方</td></tr>
     </table>
+    <h3>7.4 在文章加入相片與表格</h3>
+    <ul>
+      <li><strong>相片：</strong>在正文編輯器中把游標放到想插入的位置，使用編輯器的圖片功能上傳或插入相片；相片在文章頁會全闊顯示並帶圓角。封面圖（Cover Image）則顯示在列表卡片及文章頁頂部。</li>
+      <li><strong>表格：</strong>在正文中以以下格式輸入（每一行是一列，用 <code>|</code> 分隔欄位，第二行是分隔線）：</li>
+    </ul>
+    <pre style="background:#f5f0eb;padding:16px;border-radius:8px;overflow-x:auto;font-size:14px;">| 課堂 | 時間 | 導師 |
+| --- | --- | --- |
+| Vinyasa Yoga | 逢星期六 10:00–11:00 | Bella Wong |
+| Yin Yoga | 逢星期日 10:00–11:00 | Kathy Lo |</pre>
+    <p>表格在文章頁會自動套用網站風格（啡色表頭、框線、隔行底色），手機上可左右捲動查看，不會撐爆版面。</p>
     <div class="box warn"><strong>注意：</strong>只有已發布（published）的文章會在網站顯示，草稿文章的網址會顯示找不到頁面（404），屬正常現象。</div>
   </div>
 

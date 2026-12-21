@@ -41,7 +41,16 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return {
         title: `${post.title} | Kalki Wellness Blog`,
         description: post.description || undefined,
-        openGraph: post.coverImage ? { images: [post.coverImage] } : undefined,
+        openGraph: {
+            type: 'article',
+            siteName: 'Kalki Wellness',
+            title: post.title,
+            description: post.description || undefined,
+            url: `https://www.kalkiwellness.com/blog/${post.slug}`,
+            publishedTime: post.publishedAt || undefined,
+            authors: post.authorName ? [post.authorName] : undefined,
+            images: post.coverImage ? [post.coverImage] : undefined,
+        },
     }
 }
 
@@ -84,6 +93,15 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                             ol: ({ children }) => <ol className="list-decimal pl-6 mb-5 space-y-2">{children}</ol>,
                             a: ({ href, children }) => <a href={href} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 hover:opacity-80">{children}</a>,
                             blockquote: ({ children }) => <blockquote className="border-l-2 border-primary/40 pl-5 my-6 text-stone-600">{children}</blockquote>,
+                            table: ({ children }) => (
+                                <div className="overflow-x-auto my-6 rounded-xl border border-stone-200">
+                                    <table className="w-full text-sm border-collapse">{children}</table>
+                                </div>
+                            ),
+                            thead: ({ children }) => <thead className="bg-primary text-white">{children}</thead>,
+                            th: ({ children }) => <th className="px-4 py-3 text-left font-bold whitespace-nowrap">{children}</th>,
+                            td: ({ children }) => <td className="px-4 py-3 border-t border-stone-200 align-top">{children}</td>,
+                            tr: ({ children }) => <tr className="even:bg-sand/60">{children}</tr>,
                             img: ({ src, alt }) => (
                                 // eslint-disable-next-line @next/next/no-img-element
                                 <img src={typeof src === 'string' ? src : undefined} alt={alt || ''} className="rounded-2xl my-6 w-full h-auto" />

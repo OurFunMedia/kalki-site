@@ -2,6 +2,19 @@ import { load } from 'outstatic/server'
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Link from 'next/link';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: 'Blog | Kalki Wellness',
+    description: 'Kalki Wellness Blog：瑜伽、頌缽療癒與身心健康分享。',
+    openGraph: {
+        type: 'website',
+        siteName: 'Kalki Wellness',
+        title: 'Blog | Kalki Wellness',
+        description: 'Kalki Wellness Blog：瑜伽、頌缽療癒與身心健康分享。',
+        url: 'https://www.kalkiwellness.com/blog',
+    },
+}
 
 type BlogPost = {
     title: string

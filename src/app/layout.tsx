@@ -21,8 +21,16 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.kalkiwellness.com"),
   title: "Kalki Wellness",
   description: "A sanctuary for your mind and body.",
+  openGraph: {
+    type: "website",
+    siteName: "Kalki Wellness",
+    title: "Kalki Wellness",
+    description: "A sanctuary for your mind and body.",
+    url: "https://www.kalkiwellness.com",
+  },
 };
 
 export default function RootLayout({
